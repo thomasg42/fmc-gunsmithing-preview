@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>FMC Gunsmithing | Field-grade Montana Customs (3D preview)</title>
+<meta name="description" content="Preview concept by Forever Gold AI for FMC Gunsmithing, near Frenchtown, Missoula County, Montana. Not the live site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+
+:root{--accent:#d9b46c;--ch:118vh}
+html{scroll-padding-top:var(--h,64px)} 
+
+
+header{position:sticky;top:0;z-index:50;isolation:isolate}
+header::before,header::after{content:"";position:absolute;inset:0;z-index:-1;transition:opacity .35s ease}
+header::before{background:linear-gradient(180deg,rgba(8,7,6,.72),rgba(8,7,6,0))}
+header::after{background:#0e0d0b;border-bottom:1px solid color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 8px 24px rgba(0,0,0,.35);opacity:0}
+header.solid::after{opacity:1}
+header.solid::before{opacity:0}
+
+
+.stackx{background:#0b0a09;color:#fff}
+.shead{max-width:1240px;margin:0 auto;padding:12vh 5vw 4vh}
+.fr{margin:0}
+.fr .ph{position:relative;overflow:hidden}
+.fr img{display:block;width:100%;height:auto}
+.fc{max-width:1240px;margin:0 auto;padding:18px 5vw 9vh}
+.fc .n{font-weight:600;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.fc h3{font-size:clamp(28px,4.4vw,64px);margin:6px 0 10px}
+.rail{display:none;align-items:center;gap:6px;margin-top:12px;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.rail .rn{margin-right:10px;white-space:nowrap}
+.rail i{width:24px;height:3px;border-radius:2px;background:rgba(255,255,255,.28)}
+.rail i.on{background:var(--accent)}
+
+html.motion .stackx{height:calc(var(--n) * var(--ch) + 100vh - var(--h,64px));height:calc(var(--n) * var(--ch) + 100svh - var(--h,64px))}
+html.motion .stackx .sstage{position:sticky;top:var(--h,64px);height:calc(100vh - var(--h,64px));height:calc(100svh - var(--h,64px));overflow:hidden}
+html.motion .stackx .shead{position:absolute;z-index:5;left:5vw;top:3.6vh;width:min(70vw,980px);margin:0;padding:0;max-width:none;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+html.motion .stackx .shead h2{font-size:clamp(26px,3.2vw,44px);margin:6px 0 0}
+html.motion .rail{display:flex}
+
+html.motion .fr{position:absolute;inset:0;pointer-events:none;opacity:0}
+html.motion .fr:first-of-type{opacity:1}
+html.motion .fr .ph{position:absolute;inset:0}
+html.motion .fr .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+
+html.motion .fr .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,7,6,.62) 0%,rgba(8,7,6,.1) 24%,rgba(8,7,6,0) 40%,rgba(8,7,6,0) 52%,rgba(8,7,6,.82) 100%)}
+html.motion .fc{position:absolute;z-index:4;left:5vw;right:5vw;bottom:7vh;margin:0;padding:0;max-width:none;text-shadow:0 2px 16px rgba(0,0,0,.6);will-change:transform,opacity}
+html.motion .fr:not(:first-of-type) .fc{opacity:0}
+
+.fc .acts{pointer-events:auto;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+
+@media (max-width:600px){
+  html.motion .stackx .shead{left:5vw;right:5vw;width:auto;top:2.6vh}
+  html.motion .fc{bottom:5vh}
+  .fc h3{font-size:clamp(28px,8vw,40px)}
+}
+
+:root{--accent:#c9ad72;--gold:#968152;--ink:#0d0c0a;--bone:#f3ebdd;--serif:"Playfair Display",Charter,Cambria,Georgia,serif;--sans:Jost,Avenir,Montserrat,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ink);color:#f4efe6;font:300 17px/1.6 var(--sans);-webkit-text-size-adjust:100%}
+img{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.005em}
+.eyebrow{font:500 12px/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+.pill{display:inline-block;background:rgba(8,7,6,.62);padding:4px 10px;border-radius:999px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid rgba(243,235,221,.55);color:#fff;text-decoration:none;font:400 15px/1 var(--sans);letter-spacing:.04em;background:transparent}
+.btn.solid{background:var(--bone);color:#17130c;border-color:var(--bone);font-weight:500}
+.btn:focus-visible,.call:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:480px){.nophone{display:none}}  /* the tagline stays on one line on phones */
+@media (max-width:360px){.hero .pill{letter-spacing:.14em}}
+.skip{position:absolute;left:-999px;top:0;z-index:99;background:var(--bone);color:#111;padding:10px 14px}
+.skip:focus{left:8px;top:8px}
+
+/* demo bar + header */
+.demo{position:relative;z-index:60;background:#1a1712;color:#d9cfbd;font:400 12.5px/1.4 var(--sans);text-align:center;padding:7px 14px;border-bottom:1px solid rgba(201,173,114,.25)}
+header{display:flex;align-items:center;gap:18px;min-height:64px;padding:8px max(16px,4vw);padding-top:max(8px,env(safe-area-inset-top))}
+.brand{flex:1 1 auto;min-width:0;text-decoration:none;display:flex;flex-direction:column;line-height:1.05}
+.brand b{font:400 22px/1 var(--serif);letter-spacing:.01em;color:#fff}
+.brand small{font:500 10px/1.3 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--accent);margin-top:4px}
+nav{display:flex;gap:22px}
+nav a{text-decoration:none;font:400 14px/1 var(--sans);letter-spacing:.06em;color:#e9e1d2;padding:16px 0}
+nav a:hover{color:#fff}
+.call{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;min-width:48px;padding:0 18px;border-radius:999px;background:var(--bone);color:#17130c;text-decoration:none;font:500 15px/1 var(--sans);white-space:nowrap}
+.call svg{width:17px;height:17px;flex:0 0 auto}
+@media (max-width:980px){nav{display:none}}
+@media (max-width:560px){.call .num{display:none}}
+@media (max-width:420px){.brand b{font-size:19px}.brand small{font-size:9px;letter-spacing:.2em}.call{padding:0 14px}}
+@media (max-width:340px){.call svg{display:none}}
+
+/* picture slots: a Gemini picture, or a labeled empty slot until it lands (never a drawn stand-in) */
+.pending{position:absolute;inset:0;display:grid;place-items:center;background:#16130f;color:#8d8170;font:400 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:20px;border:1px dashed rgba(201,173,114,.25)}
+.slot{position:relative;overflow:hidden}
+/* depth layers: registered full-canvas Gemini layers, farthest first. Nearer layers grow more with the scroll,
+   so every picture comes toward the visitor; the background drop moves least. Still layout: they sit flat. */
+.dp{position:absolute;inset:0;overflow:hidden;transform-origin:50% 60%}
+.dp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:inherit}
+.hero .dp{transform-origin:40% 54%}
+.dp.low{transform-origin:50% 85%}  /* landscapes grow from low down, so a nearer band always covers the seam behind it */
+html:not(.motion) .fr .dp{position:relative}
+html:not(.motion) .fr .dp img:first-child{position:relative;height:auto}
+
+/* hero: one forward camera push into the bench */
+.hero{position:relative;margin-top:calc(-1 * var(--h,64px));background:#0b0a08}
+.hero .stage{position:relative;height:100vh;height:100svh;overflow:hidden}
+.hero .slot{position:absolute;inset:0}
+.hero .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:15% 85%;transform-origin:40% 54%;will-change:transform}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,7,6,.55) 0%,rgba(8,7,6,0) 26%,rgba(8,7,6,0) 46%,rgba(8,7,6,.78) 82%,rgba(8,7,6,.92) 100%)}
+.hero .copy{position:absolute;left:max(18px,5vw);right:max(18px,5vw);bottom:9vh;max-width:1000px;will-change:opacity,transform}
+.hero h1{font-size:clamp(40px,5vw,72px);margin:12px 0 10px;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.hero p{margin:0 0 22px;font-size:clamp(17px,1.6vw,21px);color:#ece4d6;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+html.motion .hero{height:170vh}
+html.motion .hero .stage{position:sticky;top:0}
+/* Thomas, 2026-12-25: "zoom out a bit so you can see the whole gun". Screens narrower than 4:3 (phones, tablets,
+   narrow windows) cropped the rifle to a slice; they get the whole picture as a band under the header instead,
+   with soft top and bottom edges. Wider screens crop only sky and bench (object-position keeps the muzzle in). */
+@media (max-aspect-ratio:4/3){
+  .hero .slot .dp{inset:auto 0 auto 0;top:calc(var(--h,64px) + 2vh);height:auto;aspect-ratio:3/2;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 78%,transparent 100%)}
+}
+/* short phones: a smaller headline keeps the words below the rifle */
+@media (max-aspect-ratio:4/3) and (max-height:620px){.hero h1{font-size:32px}.hero p{display:none}}
+
+/* highlight strip: one list, slow loop, pause control; still layout = centered rows */
+.strip{position:relative;background:#120f0c;border-top:1px solid rgba(201,173,114,.22);border-bottom:1px solid rgba(201,173,114,.22);overflow:hidden}
+.strip ul{list-style:none;margin:0;padding:18px 0;display:flex;width:max-content}
+.strip li{white-space:nowrap;padding:0 26px;font:400 15px/1.4 var(--sans);letter-spacing:.06em;color:#eadfca}
+.strip li::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin-left:52px;vertical-align:middle}
+html.motion .strip ul{animation:marq 70s linear infinite}
+html.motion .strip.paused ul{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.strip .pause{position:absolute;right:8px;top:50%;transform:translateY(-50%);min-height:44px;min-width:44px;border-radius:999px;border:1px solid rgba(243,235,221,.4);background:#120f0c;color:#eadfca;font:400 12px/1 var(--sans);letter-spacing:.08em;padding:0 14px;cursor:pointer}
+html:not(.motion) .strip ul{width:auto;flex-wrap:wrap;justify-content:center;padding:18px 12px;gap:8px 0}
+html:not(.motion) .strip li[aria-hidden]{display:none}
+html:not(.motion) .strip .pause{display:none}
+
+/* section intro + text rows */
+.intro{max-width:1240px;margin:0 auto;padding:14vh max(18px,5vw) 6vh}
+.intro h2{font-size:clamp(34px,5vw,72px);margin:10px 0 12px}
+.intro p{max-width:640px;margin:0;color:#d9d0c1}
+.fc p{margin:0;max-width:560px;color:#efe7da}
+.price{font:400 15px/1.5 var(--sans);letter-spacing:.03em;color:#f3e6c9}
+.price b{font-weight:500;color:#fff}
+
+/* pinned scenes */
+.pin{position:relative;background:#0b0a08}
+.pin .stage{position:relative;overflow:hidden}
+html.motion .pin .stage{position:sticky;top:var(--h,64px);height:calc(100vh - var(--h,64px));height:calc(100svh - var(--h,64px))}
+.scene-head{position:relative;z-index:5;padding:5vh max(18px,5vw) 0;max-width:980px}
+.scene-head h2{font-size:clamp(30px,4vw,58px);margin:8px 0 6px}
+.scene-head p{margin:0;color:#ddd3c3}
+
+/* repair: before wipes off to reveal after */
+.wipe .pics{position:relative;aspect-ratio:16/9;margin:3vh 0 0}
+html.motion .wipe .pics{position:absolute;inset:0;margin:0;aspect-ratio:auto}
+.wipe .slot{position:absolute;inset:0}
+.wipe .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+html.motion .wipe .before{will-change:clip-path}
+.wipe .edge{position:absolute;top:0;bottom:0;width:2px;background:var(--accent);box-shadow:0 0 18px rgba(201,173,114,.8);left:0;opacity:0;z-index:3}
+.wipe .tag{position:absolute;z-index:4;bottom:6vh;font:500 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;background:rgba(8,7,6,.7);padding:9px 14px;border-radius:999px}
+.wipe .tag.a{left:max(18px,5vw);color:var(--accent)}.wipe .tag.b{right:max(18px,5vw)}
+html.motion .wipe .scene-head{position:absolute;left:0;top:0;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+html.motion .wipe .pics::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(8,7,6,.7) 0%,rgba(8,7,6,0) 30%,rgba(8,7,6,0) 70%,rgba(8,7,6,.6) 100%)}
+html:not(.motion) .wipe .after{position:relative;aspect-ratio:16/9;margin-top:10px}
+html:not(.motion) .wipe .tag,html:not(.motion) .wipe .edge{display:none}
+html:not(.motion) .wipe .pics{display:flex;flex-direction:column;aspect-ratio:auto}
+html:not(.motion) .wipe .pics .slot{position:relative;aspect-ratio:16/9}
+
+/* cerakote coat cycle + optic drop: cut-out rifles floating on the dark page */
+.float{background:radial-gradient(ellipse at 50% 58%,#2b241c 0%,#14110d 55%,#0b0a08 100%)}
+.rig{position:relative;width:min(1180px,92vw);aspect-ratio:16/5.5;margin:2vh auto 0;perspective:1400px}
+.rig .layer{position:absolute;inset:0;transform-style:preserve-3d}
+.rig .slot{position:absolute;inset:0;overflow:visible}
+.rig .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.states{list-style:none;margin:0 auto;padding:0 max(18px,5vw) 4vh;max-width:1180px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.states li{border-top:1px solid rgba(243,235,221,.2);padding-top:12px;transition:border-color .3s}
+.states li h3{font:400 20px/1.2 var(--serif);margin:0 0 4px}
+.states li .price{font-size:14px;color:#cfc4b1}
+.states li.on{border-top-color:var(--accent)}
+.states li.on h3{color:var(--accent)}
+html.motion .coat .rig{max-height:56vh}
+html.motion .coat .rig .slot{opacity:0}
+html.motion .coat .rig .slot:first-child{opacity:1}
+html:not(.motion) .coat .rig{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:auto;perspective:none}
+html:not(.motion) .coat .rig .layer{position:static;display:contents}
+html:not(.motion) .coat .rig .slot{position:relative;aspect-ratio:16/5.5}
+@media (max-width:760px){.states{grid-template-columns:1fr 1fr;gap:12px 14px}.states li h3{font-size:17px}}
+.optic .rig .scope{will-change:transform,opacity}
+html.motion .optic .rig{max-height:54vh}
+.optic .land{text-align:center;font:400 clamp(22px,3vw,34px)/1.2 var(--serif);color:var(--accent);margin:0}
+html.motion .optic .land{opacity:0}
+.plist{list-style:none;margin:2vh auto 0;padding:0 max(18px,5vw) 5vh;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px}
+
+/* add-ons: the fully built rifle pulls apart into priced parts, holds, then goes back together */
+.xrig{aspect-ratio:16/9}
+html.motion .xrig{width:min(1180px,92vw,calc((100svh - var(--h,64px) - 320px) * 16 / 9));margin-top:0}
+html.motion .xpl .scene-head{padding-top:3vh}
+.xrig .spin{position:absolute;inset:0;transform-style:preserve-3d}
+.xrig .part{transform:translate(calc(var(--x,0) * 1%),calc(var(--y,0) * 1%))}
+html.motion .xrig .part{transform:none}
+html:not(.motion) .xrig .whole{display:none}
+.mk{position:absolute;left:var(--mx);top:var(--my);z-index:6;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--accent);color:#17130c;font:500 13px/26px var(--sans);text-align:center;box-shadow:0 0 0 4px rgba(201,173,114,.25)}
+.mk.r{margin-left:5px}  /* small parts: the number sits just right of the part, never on it */
+.mk[hidden]{display:none}
+html.motion .mk{opacity:0}
+.xlist{grid-template-columns:repeat(7,1fr);gap:14px;padding-bottom:1vh}
+.xlist li h3{font-size:18px}
+.xlist li h3 i{font-style:normal;color:var(--accent);margin-right:6px}
+html.motion .xlist li{opacity:.4;transition:opacity .25s}
+html.motion .xlist li.on{opacity:1}
+.xland{text-align:center;margin:0 0 2vh}
+html.motion .xland{opacity:0}
+.xland a{color:var(--accent)}
+@media (max-width:1100px){.xlist{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:760px){.xlist{grid-template-columns:1fr 1fr}.xlist li:last-child{grid-column:1 / -1}.xlist li .price{font-size:13px}}
+@media (max-width:600px){
+  .xlist{grid-template-columns:1fr;gap:5px;padding-bottom:1vh}
+  .xlist li{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;border-top:0;padding-top:0}
+  .xlist li:last-child{grid-column:auto}
+  .xlist li h3{font-size:16px;margin:0}
+  .xlist li .price{font-size:12.5px;line-height:1.4}
+  .xpl .scene-head{padding-top:3vh}
+  html.motion .xpl .stage{display:flex;flex-direction:column;justify-content:center}
+}
+@media (max-width:380px){.xpl .scene-head p{display:none}}
+
+/* option chips (build yours, pistols): radio/checkbox inputs fill each pill, so tap, click and keyboard all work */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:44px;margin:0;padding:9px 15px;border:1px solid rgba(243,235,221,.26);border-radius:999px;cursor:pointer;font:400 15px/1.2 var(--sans);letter-spacing:0;text-transform:none;color:#efe7da;-webkit-tap-highlight-color:transparent}
+.chip input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;opacity:0;cursor:pointer}
+.chip b{font-weight:500;color:var(--accent)}
+.chip.on{border-color:var(--accent);background:rgba(201,173,114,.16);color:#fff}
+.chip.on b{color:#fff}
+.chip.dis{opacity:.38}
+.chip.dis input{cursor:not-allowed}
+.chip:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.chip input:focus-visible{outline:0}
+
+/* pistols: one pistol, slide only or full, in the color you pick */
+.pis{background:#0d0c0a;padding-bottom:10vh}
+.pis .intro{padding-top:9vh;padding-bottom:3vh}
+.pgrid{max-width:1240px;margin:0 auto;padding:0 max(18px,5vw);display:grid;grid-template-columns:1.25fr .75fr;gap:4vw;align-items:center}
+.prig{width:100%;aspect-ratio:var(--pa,16/9);margin:0;overflow:hidden;perspective:none}
+.prig .layer{transition:opacity .35s ease}
+.prig .layer.off{opacity:0}
+.prig .slot img{inset:auto;left:var(--pl,0);top:var(--pt,0);width:var(--pw,100%);height:var(--ph,100%);max-width:none;object-fit:fill}
+.pform fieldset,.bform fieldset{border:0;margin:0 0 18px;padding:0;min-width:0}
+.pform legend{font:500 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;padding:0}
+.pform .sub{font-size:14px;color:#bfb4a1;margin:8px 0 0}
+.pform .total{margin-bottom:6px}
+@media (prefers-reduced-motion:reduce){.prig .layer{transition:none}}
+@media (max-width:860px){.pgrid{grid-template-columns:1fr;gap:10px;align-items:start}.prig{margin:0 calc(-1 * max(18px,5vw));width:auto;position:sticky;top:var(--h,64px);z-index:5;background:#0d0c0a;box-shadow:0 10px 18px -12px #000}}
+
+/* build yours: pick the job, then what rides along; the rifle shows every choice */
+.bld{background:#0d0c0a;padding-bottom:12vh}
+.bgrid{max-width:1240px;margin:0 auto;padding:0 max(18px,5vw);display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:start}
+.bview{position:sticky;top:calc(var(--h,64px) + 16px)}
+.brig{width:100%;aspect-ratio:var(--ba,3350/1200);margin:0;overflow:hidden;perspective:none}
+.brig .slot img{inset:auto;left:var(--bl,-4.48%);top:var(--bt,-40%);width:var(--bw,114.63%);height:var(--bh,180%);max-width:none;object-fit:fill}
+.brig .layer{transition:opacity .35s ease,transform .45s ease}
+.brig .layer.off{opacity:0}
+.brig [data-g="optic"].off{transform:translateY(-10%)}
+.brig [data-g="under"].off,.brig [data-g="mag"].off{transform:translateY(9%)}
+.brig [data-g="light"].off,.brig [data-g="laser"].off{transform:translateY(6%)}
+.brig [data-g="stock"].off{transform:translateX(4%)}
+.brig [data-g="muzzle"].off{transform:translateX(-4%)}
+@media (prefers-reduced-motion:reduce){.brig .layer{transition:none}}
+.bview p{font-size:14px;color:#bfb4a1;margin:10px 0 0;text-align:center}
+.bform legend{font:500 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;padding:0}
+.bform .sub{font-size:14px;color:#bfb4a1;margin:-4px 0 10px}
+.bform .sub.owk{margin:12px 0 8px;font:500 11px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#bfb4a1}
+.opt{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:1px solid rgba(243,235,221,.22);border-radius:8px;margin:0 0 8px;cursor:pointer;text-transform:none;letter-spacing:0;font:400 16px/1.3 var(--sans);color:#efe7da}
+.opt b{margin-left:auto;padding-left:10px;font-weight:500;color:#fff;white-space:nowrap}
+.opt input{display:inline-block;width:20px;height:20px;min-height:0;margin:0;padding:0;flex:0 0 auto;accent-color:#c9ad72}
+.opt.on{border-color:var(--accent);background:rgba(201,173,114,.1)}
+.opt.dis{opacity:.45;cursor:not-allowed}
+.opts2{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+.total{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;border-top:1px solid rgba(243,235,221,.2);padding-top:14px;margin-bottom:14px}
+.total b{font:400 40px/1 var(--serif);color:#fff}
+.total small{flex-basis:100%;color:#bfb4a1;font-size:13.5px}
+.bmsg{font-size:14px;color:#e2b9a8;min-height:1.4em;margin:8px 0 0}
+@media (max-width:860px){.bgrid{grid-template-columns:1fr;gap:14px}.bview{top:var(--h,64px);z-index:5;background:#0d0c0a;margin:0 calc(-1 * max(18px,5vw));padding:4px 0 6px;box-shadow:0 10px 18px -12px #000}.bview p{display:none}}
+/* phone on its side: picture left (sticky), choices right, so the picture never fills the short screen */
+@media (max-width:860px) and (orientation:landscape) and (max-height:520px){.bgrid{grid-template-columns:1.05fr .95fr;gap:16px}.bview{margin:0;padding:6px 0;box-shadow:none}.pgrid{grid-template-columns:1.1fr .9fr;align-items:center}.prig{margin:0;width:100%;position:relative;box-shadow:none}}
+@media (max-width:520px){.opts2{grid-template-columns:1fr}}
+
+/* swatch + photo rows that grow in place with the scroll */
+.row{max-width:1240px;margin:0 auto;padding:0 max(18px,5vw) 10vh;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.row figure{margin:0}
+.row .slot{aspect-ratio:3/2;border-radius:4px}
+.row .slot img{width:100%;height:100%;object-fit:cover;display:block}
+.row figcaption{font:400 14px/1.4 var(--sans);color:#cfc4b1;padding-top:8px;letter-spacing:.03em}
+.wide{max-width:1240px;margin:0 auto;padding:0 max(18px,5vw) 10vh}
+.wide .slot{aspect-ratio:3/2;border-radius:4px}
+.wide .slot img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.row{grid-template-columns:1fr}}
+html.motion .rv{will-change:transform,opacity}
+
+/* promise band: gold over the Clark Fork, cards light one by one */
+.band .slot{position:absolute;inset:0}
+.band .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.band .tint{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,10,.55) 0%,rgba(150,129,82,.38) 45%,rgba(13,12,10,.88) 100%)}
+.band .inner{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:12vh max(18px,5vw) 10vh}
+.band h2{font-size:clamp(32px,4.6vw,66px);margin:10px 0 28px;max-width:860px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;list-style:none;margin:0;padding:0}
+.cards li{background:linear-gradient(160deg,rgba(243,235,221,.95),rgba(226,211,183,.92));color:#1b160e;border-radius:6px;padding:20px 18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.cards b{display:block;font:400 clamp(24px,2.6vw,36px)/1 var(--serif);margin-bottom:6px}
+.cards span{font:400 14px/1.35 var(--sans)}
+html.motion .band .inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding-top:0;padding-bottom:0}
+html.motion .cards li{opacity:0}
+@media (max-width:860px){.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:380px){.cards li{padding:14px 12px}}
+
+/* contact: scenic landscape flies, the form holds still */
+.contact{position:relative;overflow:hidden;background:#0b0d12}
+.contact .slot{position:absolute;inset:0}
+.contact .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 50%;will-change:transform}
+.contact .tint{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,14,.82) 0%,rgba(8,10,14,.45) 50%,rgba(8,10,14,.2) 100%)}
+.contact .inner{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:14vh max(18px,5vw);display:grid;grid-template-columns:1fr minmax(300px,440px);gap:6vw;align-items:center}
+.contact h2{font-size:clamp(34px,4.6vw,64px);margin:10px 0 14px}
+.bigcall{display:inline-block;font:400 clamp(28px,3.4vw,44px)/1.1 var(--serif);color:#fff;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:4px;margin:6px 0 18px}
+.hours{list-style:none;margin:0;padding:0;font-size:15px;color:#ddd5c6}
+.hours li{display:flex;justify-content:space-between;max-width:300px;border-bottom:1px solid rgba(243,235,221,.14);padding:7px 0}
+form.card{background:linear-gradient(165deg,#f6efe2,#e9dcc4);color:#1c170f;border-radius:8px;padding:26px 24px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+form.card h3{font:400 26px/1.15 var(--serif);margin:0 0 4px}
+form.card .note{font-size:13px;color:#5d523f;margin:0 0 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;font:500 12px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#4d4434;margin-bottom:10px}
+input,textarea{display:block;width:100%;margin-top:5px;font:400 16px/1.3 var(--sans);color:#1c170f;background:#fffdf8;border:1px solid #c7b99f;border-radius:4px;padding:12px 12px;min-height:48px}
+textarea{min-height:84px;resize:vertical}
+form.card button{width:100%;min-height:50px;border:0;border-radius:999px;background:#1c170f;color:#f6efe2;font:500 15px/1 var(--sans);letter-spacing:.06em;cursor:pointer;margin-top:4px}
+form.card .done{font-size:14px;color:#2f5130;margin:12px 0 0;min-height:1.4em}
+@media (max-width:860px){.contact .inner{grid-template-columns:1fr;padding:10vh max(16px,5vw)}.contact .tint{background:linear-gradient(180deg,rgba(8,10,14,.75),rgba(8,10,14,.55) 50%,rgba(8,10,14,.75))}}
+@media (max-width:380px){.two{grid-template-columns:1fr}form.card{padding:20px 16px}}
+
+footer{background:#090807;color:#a99f8e;font-size:13.5px;padding:34px max(18px,5vw) calc(34px + env(safe-area-inset-bottom));border-top:1px solid rgba(201,173,114,.2)}
+footer p{max-width:980px;margin:0 auto 8px}
+
+/* stacks: phones keep the same scenes; captions sit on the dark band */
+.stackx .fc .price{margin-top:6px}
+.ph .pending{position:relative;aspect-ratio:3/2}
+html.motion .ph .pending{position:absolute;inset:0;aspect-ratio:auto}
+@media (max-width:600px){html.motion .stackx .shead h2{font-size:26px}}
+/* calm stacks (Thomas, 2026-12-25: guns "too zoomed in", the scroll "jumps"): the whole firearm, always, and the
+   words never sit on it. Below 1100px the picture is a band between the heading and the tallest caption (the
+   engine sets .ph top/bottom); from 1100px it fills the right of the stage and the words take the left column.
+   The .dp box is exactly 3:2 and contained in .ph (container units), so cover crops nothing. */
+html.motion .stackx[data-mode="calm"] .fr .ph{container-type:size}
+html.motion .stackx[data-mode="calm"] .fr .ph::after{display:none}
+html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;width:min(100cqw,150cqh);height:min(100cqh,66.667cqw);translate:-50% -50%;border-radius:4px}
+@media (min-width:1100px){
+  html.motion .stackx[data-mode="calm"] .fr .ph{left:37%;right:3vw;top:3vh;bottom:3vh}
+  html.motion .stackx[data-mode="calm"] .fr .ph .dp{left:auto;right:0;translate:0 -50%}
+  html.motion .stackx[data-mode="calm"] .shead{width:30vw}
+  html.motion .stackx[data-mode="calm"] .fc{right:auto;width:30vw;bottom:9vh}
+  html.motion .stackx[data-mode="calm"] .fc h3{font-size:clamp(30px,2.7vw,46px)}
+}
+/* phones: the depth layers are smaller, so the same chapter would sit visibly still for ~300 px. Shorter chapters
+   keep every hold under ~230 px (measured at 390x664). !important beats the section's inline --ch. */
+@media (max-width:760px){html.motion .stackx[data-mode="calm"]{--ch:52vh !important}}
+/* tall screens: show the whole firearm instead of cropping a long rifle to its middle */
+@media (max-aspect-ratio:4/5){
+  html.motion .stackx .fr .ph img{object-fit:contain;object-position:50% 46%}
+  html.motion .wipe .pics{inset:auto 0 auto 0;top:36%;aspect-ratio:16/9}
+  html.motion .wipe .pics::after{display:none}
+  .wipe .tag{bottom:auto;top:calc(100% + 14px)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo" role="note">Design preview for FMC Gunsmithing by Forever Gold AI. Concept images; the form sends nothing.</div>
+<header>
+  <a class="brand" href="#top" aria-label="FMC Gunsmithing, back to top"><b>FMC Gunsmithing</b><small>Field-grade Montana Customs</small></a>
+  <nav aria-label="Sections"><a href="#repair">Repair</a><a href="#cerakote">Cerakote</a><a href="#custom">Custom</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="call" href="tel:+14066902925" aria-label="Call or text FMC Gunsmithing at (406) 690-2925"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now<span class="num">&nbsp;(406) 690-2925</span></a>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h-top">
+  <div class="stage">
+    <div class="slot"><div class="dp" data-n="5"><img src="img/fmc-01-hero-L1-1600.webp" srcset="img/fmc-01-hero-L1-1600.webp 1600w, img/fmc-01-hero-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="A heirloom walnut bolt-action rifle resting in a felt cradle on a gunsmith&#x27;s wooden workbench, with hand tools on a pegboard and pine hills through the window" data-d="0" loading="eager" decoding="async" fetchpriority="high"><img src="img/fmc-01-hero-L2-1600.webp" srcset="img/fmc-01-hero-L2-1600.webp 1600w, img/fmc-01-hero-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.3" loading="eager" decoding="async"><img src="img/fmc-01-hero-L3-1600.webp" srcset="img/fmc-01-hero-L3-1600.webp 1600w, img/fmc-01-hero-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.55" loading="eager" decoding="async"><img src="img/fmc-01-hero-L4-1600.webp" srcset="img/fmc-01-hero-L4-1600.webp 1600w, img/fmc-01-hero-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.7" loading="eager" decoding="async"><img src="img/fmc-01-hero-L5-1600.webp" srcset="img/fmc-01-hero-L5-1600.webp 1600w, img/fmc-01-hero-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.62" loading="eager" decoding="async"></div></div>
+    <div class="shade"></div>
+    <div class="copy">
+      <div class="eyebrow"><span class="pill">Gunsmithing near Frenchtown<span class="nophone">, Montana</span></span></div>
+      <h1 id="h-top">Field-grade Montana Customs</h1>
+      <p>Repairs, refurbishment and customization.</p>
+      <div class="acts"><a class="btn solid" href="#contact">Free restoration consult</a><a class="btn" href="tel:+14066902925" aria-label="Call or text FMC Gunsmithing at (406) 690-2925">Call or text</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Why FMC">
+  <ul>
+    <li>Montana-raised</li><li>12 years Army Tank Commander</li><li>A.S. Firearms Technology, SDI</li><li>15+ years hands-on</li><li>Near Frenchtown, Missoula County</li><li>Free restoration consultations</li><li>Call or text (406) 690-2925</li><li>Mon–Fri 9–5 · Sat 9–12</li>
+    <li aria-hidden="true">Montana-raised</li><li aria-hidden="true">12 years Army Tank Commander</li><li aria-hidden="true">A.S. Firearms Technology, SDI</li><li aria-hidden="true">15+ years hands-on</li><li aria-hidden="true">Near Frenchtown, Missoula County</li><li aria-hidden="true">Free restoration consultations</li><li aria-hidden="true">Call or text (406) 690-2925</li><li aria-hidden="true">Mon–Fri 9–5 · Sat 9–12</li>
+  </ul>
+  <button class="pause" type="button" aria-pressed="false">Pause</button>
+</section>
+
+<section class="stackx" id="services" data-mode="calm" data-fw=".6" style="--n:4;--ch:65vh" aria-labelledby="h-svc">
+  <div class="sstage">
+    <div class="shead"><div class="eyebrow">Missoula County</div><h2 id="h-svc">Fix it. Coat it. Make it yours.</h2>
+      <div class="rail" aria-hidden="true"><span class="rn"><b>1</b> / 4</span><i class="on"></i><i></i><i></i><i></i></div></div>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-12-intro-ar-L1-1600.webp" srcset="img/fmc-12-intro-ar-L1-1600.webp 1600w, img/fmc-12-intro-ar-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="An AR-pattern rifle in a green, tan and grey camouflage coating lying on a camouflage net beside a tan sling and pouches" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-12-intro-ar-L2-1600.webp" srcset="img/fmc-12-intro-ar-L2-1600.webp 1600w, img/fmc-12-intro-ar-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.7" loading="lazy" decoding="async"><img src="img/fmc-12-intro-ar-L3-1600.webp" srcset="img/fmc-12-intro-ar-L3-1600.webp 1600w, img/fmc-12-intro-ar-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Gunsmithing services</div><h3>Old, broken or new</h3><p>Repairs, scopes, accessories and deep cleaning.</p></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-13-svc-cerakote-L1-1600.webp" srcset="img/fmc-13-svc-cerakote-L1-1600.webp 1600w, img/fmc-13-svc-cerakote-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A custom AR-pattern rifle in a sky blue and burnt orange ceramic coating standing on its bipod on a plank table" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L2-1600.webp" srcset="img/fmc-13-svc-cerakote-L2-1600.webp 1600w, img/fmc-13-svc-cerakote-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L3-1600.webp" srcset="img/fmc-13-svc-cerakote-L3-1600.webp 1600w, img/fmc-13-svc-cerakote-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L4-1600.webp" srcset="img/fmc-13-svc-cerakote-L4-1600.webp 1600w, img/fmc-13-svc-cerakote-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L5-1600.webp" srcset="img/fmc-13-svc-cerakote-L5-1600.webp 1600w, img/fmc-13-svc-cerakote-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Cerakote</div><h3>A new coat of armor</h3><div class="acts"><a class="btn" href="#cerakote">See coatings</a></div></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-14-svc-custom-L1-1600.webp" srcset="img/fmc-14-svc-custom-L1-1600.webp 1600w, img/fmc-14-svc-custom-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A flat dark earth pistol with a red dot optic, weapon light and red controls on a walnut table" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-14-svc-custom-L2-1600.webp" srcset="img/fmc-14-svc-custom-L2-1600.webp 1600w, img/fmc-14-svc-custom-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-14-svc-custom-L3-1600.webp" srcset="img/fmc-14-svc-custom-L3-1600.webp 1600w, img/fmc-14-svc-custom-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Customization</div><h3>Make a stock firearm yours</h3><div class="acts"><a class="btn" href="#custom">See options</a></div></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-15-svc-repair-L1-1600.webp" srcset="img/fmc-15-svc-repair-L1-1600.webp 1600w, img/fmc-15-svc-repair-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A pistol with a brushed stainless frame, blued slide and checkered walnut grips" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-15-svc-repair-L2-1600.webp" srcset="img/fmc-15-svc-repair-L2-1600.webp 1600w, img/fmc-15-svc-repair-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-15-svc-repair-L3-1600.webp" srcset="img/fmc-15-svc-repair-L3-1600.webp 1600w, img/fmc-15-svc-repair-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Repair &amp; refurbishment</div><h3>Back to original specs</h3><div class="acts"><a class="btn" href="#repair">See restorations</a></div></figcaption></figure>
+  </div>
+</section>
+
+<section class="pin wipe" id="repair" style="--len:200vh" aria-labelledby="h-rep">
+  <div class="stage">
+    <div class="scene-head"><div class="eyebrow">Repair &amp; refurbishment</div><h2 id="h-rep">Rust out. Heirloom back.</h2><p>As close to original as possible.</p></div>
+    <div class="pics">
+      <div class="after-wrap"><div class="slot after"><div class="dp" data-n="2"><img src="img/fmc-02-restored-L1-1600.webp" srcset="img/fmc-02-restored-L1-1600.webp 1600w, img/fmc-02-restored-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="A restored heirloom bolt-action rifle with deep bluing and an oiled walnut stock on a leather mat" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-02-restored-L2-1600.webp" srcset="img/fmc-02-restored-L2-1600.webp 1600w, img/fmc-02-restored-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div></div>
+      <div class="before-wrap"><div class="slot before"><div class="dp" data-n="2"><img src="img/fmc-03-rusted-L1-1600.webp" srcset="img/fmc-03-rusted-L1-1600.webp 1600w, img/fmc-03-rusted-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="The same rifle before restoration, rusted and worn with a cracked, faded stock" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-03-rusted-L2-1600.webp" srcset="img/fmc-03-rusted-L2-1600.webp 1600w, img/fmc-03-rusted-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div></div>
+      <i class="edge" aria-hidden="true"></i><span class="tag a" aria-hidden="true">After</span><span class="tag b" aria-hidden="true">Before</span>
+    </div>
+  </div>
+</section>
+
+<section class="stackx" id="revolver" data-mode="calm" data-fw=".6" style="--n:2;--ch:65vh" aria-labelledby="h-rev">
+  <div class="sstage">
+    <div class="shead"><div class="eyebrow">Heirlooms, milsurps, barn finds</div><h2 id="h-rev">Worn pins. Stripped threads. Fixed.</h2>
+      <div class="rail" aria-hidden="true"><span class="rn"><b>1</b> / 2</span><i class="on"></i><i></i></div></div>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-16-revolver-before-L1-1600.webp" srcset="img/fmc-16-revolver-before-L1-1600.webp 1600w, img/fmc-16-revolver-before-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A worn old revolver with patchy bluing and surface rust on a granite countertop" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-16-revolver-before-L2-1600.webp" srcset="img/fmc-16-revolver-before-L2-1600.webp 1600w, img/fmc-16-revolver-before-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-16-revolver-before-L3-1600.webp" srcset="img/fmc-16-revolver-before-L3-1600.webp 1600w, img/fmc-16-revolver-before-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Before</div><h3>Tired finish, freckled rust</h3></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-17-revolver-after-L1-1600.webp" srcset="img/fmc-17-revolver-after-L1-1600.webp 1600w, img/fmc-17-revolver-after-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="The same revolver restored with an even deep blued finish on the granite countertop" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-17-revolver-after-L2-1600.webp" srcset="img/fmc-17-revolver-after-L2-1600.webp 1600w, img/fmc-17-revolver-after-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-17-revolver-after-L3-1600.webp" srcset="img/fmc-17-revolver-after-L3-1600.webp 1600w, img/fmc-17-revolver-after-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">After</div><h3>Free restoration consult</h3><p class="price">Priced by the firearm and the work. Ask first, free.</p><div class="acts"><a class="btn solid" href="#contact">Book a free consult</a></div></figcaption></figure>
+  </div>
+</section>
+
+<section class="pin coat float" id="cerakote" style="--len:290vh" aria-labelledby="h-cer">
+  <div class="stage">
+    <div class="scene-head"><div class="eyebrow">Cerakote</div><h2 id="h-cer">Same rifle. Four lives.</h2><p>Stripped, degreased, coated, baked. No maintenance.</p></div>
+    <div class="rig"><div class="layer">
+      <div class="slot"><img src="img/rifle-bare-1600.webp" srcset="img/rifle-bare-1600.webp 1600w, img/rifle-bare-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A slim bolt-action rifle stripped to bare bead-blasted steel" loading="lazy" decoding="async"></div>
+      <div class="slot"><img src="img/rifle-one-1600.webp" srcset="img/rifle-one-1600.webp 1600w, img/rifle-one-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="The same rifle in one continuous burnt bronze ceramic coat" loading="lazy" decoding="async"></div>
+      <div class="slot"><img src="img/rifle-two-1600.webp" srcset="img/rifle-two-1600.webp 1600w, img/rifle-two-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="The same rifle with a black action and a tan stock" loading="lazy" decoding="async"></div>
+      <div class="slot"><img src="img/rifle-pattern-1600.webp" srcset="img/rifle-pattern-1600.webp 1600w, img/rifle-pattern-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="The same rifle in a Montana camouflage coat" loading="lazy" decoding="async"></div>
+    </div></div>
+    <ol class="states">
+      <li class="on"><h3>Bare steel</h3><span class="price">Detailed teardown and degrease</span></li>
+      <li><h3>Single color</h3><span class="price">Long gun <b>$125</b> · AR <b>$175</b> · Pistol <b>$100</b>/<b>$125</b></span></li>
+      <li><h3>Two color</h3><span class="price">Long gun <b>$175</b> · AR <b>$225</b> · Pistol <b>$125</b>/<b>$150</b></span></li>
+      <li><h3>Pattern</h3><span class="price">Long gun <b>$225</b> · AR <b>$300</b> · Pistol <b>$150</b>/<b>$175</b> · camo <b>+$25</b></span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="pis" id="pistols" aria-labelledby="h-pis">
+  <div class="intro"><div class="eyebrow">Pistols</div><h2 id="h-pis">Slide only, or the whole pistol.</h2></div>
+  <div class="pgrid">
+    <div class="rig prig" style="--pa:2290/1640;--pl:-34.06%;--pt:-20.12%;--pw:167.69%;--ph:131.71%" role="img" aria-label="A polymer pistol with its slide in burnt bronze">
+      <div class="layer" data-p="slide-bronze"><div class="slot"><img src="img/pistol-slide-bronze-1600.webp" srcset="img/pistol-slide-bronze-1600.webp 1600w, img/pistol-slide-bronze-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="slide-tan"><div class="slot"><img src="img/pistol-slide-tan-1600.webp" srcset="img/pistol-slide-tan-1600.webp 1600w, img/pistol-slide-tan-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="slide-camo"><div class="slot"><img src="img/pistol-slide-camo-1600.webp" srcset="img/pistol-slide-camo-1600.webp 1600w, img/pistol-slide-camo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="full-bronze"><div class="slot"><img src="img/pistol-full-bronze-1600.webp" srcset="img/pistol-full-bronze-1600.webp 1600w, img/pistol-full-bronze-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="full-tan"><div class="slot"><img src="img/pistol-full-tan-1600.webp" srcset="img/pistol-full-tan-1600.webp 1600w, img/pistol-full-tan-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="full-two"><div class="slot"><img src="img/pistol-full-two-1600.webp" srcset="img/pistol-full-two-1600.webp 1600w, img/pistol-full-two-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer off" data-p="full-camo"><div class="slot"><img src="img/pistol-full-camo-1600.webp" srcset="img/pistol-full-camo-1600.webp 1600w, img/pistol-full-camo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="pform" role="group" aria-labelledby="h-pis">
+      <fieldset><legend>Color</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="pcol" value="bronze" checked>Bronze</label>
+        <label class="chip"><input type="radio" name="pcol" value="tan">Tan</label>
+        <label class="chip"><input type="radio" name="pcol" value="two">Two-tone</label>
+        <label class="chip"><input type="radio" name="pcol" value="camo">Camo</label>
+      </div></fieldset>
+      <fieldset><legend>Coat</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="pcov" value="slide" checked>Slide only</label>
+        <label class="chip"><input type="radio" name="pcov" value="full">Full pistol</label>
+      </div><p class="sub" id="ptwo" hidden>Two-tone is shown on the full pistol.</p></fieldset>
+      <div class="total" aria-live="polite"><span>Pistol</span><b id="ptot">$100</b><span id="pwhat">One color, slide only</span></div>
+      <p class="sub">FMC's posted pistol prices, slide only / full: one color <b>$100</b> / <b>$125</b> · two color <b>$125</b> / <b>$150</b> · pattern <b>$150</b> / <b>$175</b> · camo <b>+$25</b>. Materials included.</p>
+    </div>
+  </div>
+</section>
+
+<section class="stackx" id="gallery" data-mode="calm" data-fw=".6" style="--n:3;--ch:65vh" aria-labelledby="h-gal">
+  <div class="sstage">
+    <div class="shead"><div class="eyebrow">Coatings</div><h2 id="h-gal">Simple or loud. Metal or polymer.</h2>
+      <div class="rail" aria-hidden="true"><span class="rn"><b>1</b> / 3</span><i class="on"></i><i></i><i></i></div></div>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-21-gallery-bronze-L1-1600.webp" srcset="img/fmc-21-gallery-bronze-L1-1600.webp 1600w, img/fmc-21-gallery-bronze-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A precision AR-pattern rifle in a burnt bronze coat on its bipod on sandy rock" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-21-gallery-bronze-L2-1600.webp" srcset="img/fmc-21-gallery-bronze-L2-1600.webp 1600w, img/fmc-21-gallery-bronze-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-21-gallery-bronze-L3-1600.webp" srcset="img/fmc-21-gallery-bronze-L3-1600.webp 1600w, img/fmc-21-gallery-bronze-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-21-gallery-bronze-L4-1600.webp" srcset="img/fmc-21-gallery-bronze-L4-1600.webp 1600w, img/fmc-21-gallery-bronze-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-21-gallery-bronze-L5-1600.webp" srcset="img/fmc-21-gallery-bronze-L5-1600.webp 1600w, img/fmc-21-gallery-bronze-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Single color</div><h3>Burnt bronze</h3></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-22-gallery-blue-red-L1-1600.webp" srcset="img/fmc-22-gallery-blue-red-L1-1600.webp 1600w, img/fmc-22-gallery-blue-red-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="An AR-pattern rifle in royal blue with red controls on a striped blanket" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-22-gallery-blue-red-L2-1600.webp" srcset="img/fmc-22-gallery-blue-red-L2-1600.webp 1600w, img/fmc-22-gallery-blue-red-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.3" loading="lazy" decoding="async"><img src="img/fmc-22-gallery-blue-red-L3-1600.webp" srcset="img/fmc-22-gallery-blue-red-L3-1600.webp 1600w, img/fmc-22-gallery-blue-red-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-22-gallery-blue-red-L4-1600.webp" srcset="img/fmc-22-gallery-blue-red-L4-1600.webp 1600w, img/fmc-22-gallery-blue-red-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-22-gallery-blue-red-L5-1600.webp" srcset="img/fmc-22-gallery-blue-red-L5-1600.webp 1600w, img/fmc-22-gallery-blue-red-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Two color</div><h3>Blue and red</h3></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-23-gallery-pistol-L1-1600.webp" srcset="img/fmc-23-gallery-pistol-L1-1600.webp 1600w, img/fmc-23-gallery-pistol-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A black pistol with a camouflage-coated slide and a blue magazine base on a pine board" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-23-gallery-pistol-L2-1600.webp" srcset="img/fmc-23-gallery-pistol-L2-1600.webp 1600w, img/fmc-23-gallery-pistol-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-23-gallery-pistol-L3-1600.webp" srcset="img/fmc-23-gallery-pistol-L3-1600.webp 1600w, img/fmc-23-gallery-pistol-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Pattern</div><h3>Camo slide</h3></figcaption></figure>
+  </div>
+</section>
+
+<section class="pin optic float" id="custom" style="--len:200vh" aria-labelledby="h-opt">
+  <div class="stage">
+    <div class="scene-head"><div class="eyebrow">Optics mounting</div><h2 id="h-opt">Level. Tight. Zeroed.</h2><p>Iron sights to high-end glass.</p></div>
+    <div class="rig">
+      <div class="layer"><div class="slot"><img src="img/ar-tan-whole-1600.webp" srcset="img/ar-tan-whole-1600.webp 1600w, img/ar-tan-whole-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A tan AR-pattern rifle with a bare top rail" loading="lazy" decoding="async"></div></div>
+      <div class="layer scope"><div class="slot"><img src="img/ar-opt-lpvo-1600.webp" srcset="img/ar-opt-lpvo-1600.webp 1600w, img/ar-opt-lpvo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A low-power variable riflescope on a one-piece mount settling onto the rail" loading="lazy" decoding="async"></div></div>
+    </div>
+    <p class="land">Level and tight, whatever the job.</p>
+    <ul class="plist price"><li>Mount <b>$20</b></li><li>Mount + zero <b>$40</b></li><li>Mount, zero + dope chart <b>$80</b></li></ul>
+  </div>
+</section>
+
+<section class="stackx" id="setup" data-mode="calm" data-fw=".6" style="--n:3;--ch:65vh" aria-labelledby="h-set">
+  <div class="sstage">
+    <div class="shead"><div class="eyebrow">Customization</div><h2 id="h-set">Furniture, glass, lights, lasers.</h2>
+      <div class="rail" aria-hidden="true"><span class="rn"><b>1</b> / 3</span><i class="on"></i><i></i><i></i></div></div>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-24-opt-mount-L1-1600.webp" srcset="img/fmc-24-opt-mount-L1-1600.webp 1600w, img/fmc-24-opt-mount-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A flat dark earth carbine with a holographic sight and magnifier mounted in line on a workbench" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-24-opt-mount-L2-1600.webp" srcset="img/fmc-24-opt-mount-L2-1600.webp 1600w, img/fmc-24-opt-mount-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.3" loading="lazy" decoding="async"><img src="img/fmc-24-opt-mount-L3-1600.webp" srcset="img/fmc-24-opt-mount-L3-1600.webp 1600w, img/fmc-24-opt-mount-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-24-opt-mount-L4-1600.webp" srcset="img/fmc-24-opt-mount-L4-1600.webp 1600w, img/fmc-24-opt-mount-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-24-opt-mount-L5-1600.webp" srcset="img/fmc-24-opt-mount-L5-1600.webp 1600w, img/fmc-24-opt-mount-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Optics</div><h3>Sights that stay put</h3><p class="price">Mount <b>$20</b> · Zero <b>$40</b> · Dope chart <b>$80</b></p></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-25-furniture-L1-1600.webp" srcset="img/fmc-25-furniture-L1-1600.webp 1600w, img/fmc-25-furniture-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A laminated wood rifle stock fitted to a black receiver leaning against a fieldstone wall" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-25-furniture-L2-1600.webp" srcset="img/fmc-25-furniture-L2-1600.webp 1600w, img/fmc-25-furniture-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.1" loading="lazy" decoding="async"><img src="img/fmc-25-furniture-L3-1600.webp" srcset="img/fmc-25-furniture-L3-1600.webp 1600w, img/fmc-25-furniture-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.6" loading="lazy" decoding="async"><img src="img/fmc-25-furniture-L4-1600.webp" srcset="img/fmc-25-furniture-L4-1600.webp 1600w, img/fmc-25-furniture-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.6" loading="lazy" decoding="async"><img src="img/fmc-25-furniture-L5-1600.webp" srcset="img/fmc-25-furniture-L5-1600.webp 1600w, img/fmc-25-furniture-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.7" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Furniture</div><h3>A new saddle for the workhorse</h3><p class="price">Pistol <b>$15</b> · AR/AK <b>$20</b> · Chassis <b>$45</b> · Glass bedding <b>$60</b> · parts extra</p></figcaption></figure>
+    <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-26-accessories-L1-1600.webp" srcset="img/fmc-26-accessories-L1-1600.webp 1600w, img/fmc-26-accessories-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A flat dark earth pistol with a red dot optic beside a fixed-blade knife on a woven mat" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-26-accessories-L2-1600.webp" srcset="img/fmc-26-accessories-L2-1600.webp 1600w, img/fmc-26-accessories-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.8" loading="lazy" decoding="async"><img src="img/fmc-26-accessories-L3-1600.webp" srcset="img/fmc-26-accessories-L3-1600.webp 1600w, img/fmc-26-accessories-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+      <figcaption class="fc"><div class="n">Accessories</div><h3>Mounted and synced</h3><p class="price">Mounting <b>$15</b> · Zeroing lasers <b>$25</b>, IR included</p><div class="acts"><a class="btn solid" href="#contact">Start a project</a></div></figcaption></figure>
+  </div>
+</section>
+
+<section class="pin float xpl" id="addons" style="--len:380vh" aria-labelledby="h-xpl">
+  <div class="stage">
+    <div class="scene-head"><div class="eyebrow">Add-ons</div><h2 id="h-xpl">Pull it apart. Put it back.</h2><p>Seven add-ons. FMC's posted prices where listed.</p></div>
+    <div class="rig xrig"><div class="spin">
+      <div class="layer"><div class="slot"><img src="img/ar-body-black-1600.webp" srcset="img/ar-body-black-1600.webp 1600w, img/ar-body-black-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A black AR-pattern rifle built up with a scope, suppressor, light, laser, foregrip, tan magazine and carbine stock" loading="lazy" decoding="async"></div></div>
+      <div class="layer"><div class="slot"><img src="img/ar-barrel-16-1600.webp" srcset="img/ar-barrel-16-1600.webp 1600w, img/ar-barrel-16-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer"><div class="slot"><img src="img/ar-flash-16-1600.webp" srcset="img/ar-flash-16-1600.webp 1600w, img/ar-flash-16-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer"><div class="slot"><img src="img/ar-trig-std-1600.webp" srcset="img/ar-trig-std-1600.webp 1600w, img/ar-trig-std-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:0;--y:-17" data-of="ar-opt-lpvo" data-ox="0" data-oy="-17" data-o="0"><div class="slot"><img src="img/ar-opt-lpvo-1600.webp" srcset="img/ar-opt-lpvo-1600.webp 1600w, img/ar-opt-lpvo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:-4;--y:-10" data-of="ar-sup-16" data-ox="-4" data-oy="-10" data-o="1"><div class="slot"><img src="img/ar-sup-16-1600.webp" srcset="img/ar-sup-16-1600.webp 1600w, img/ar-sup-16-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:-5;--y:15" data-of="ar-light" data-ox="-5" data-oy="15" data-o="2" data-ma="r"><div class="slot"><img src="img/ar-light-1600.webp" srcset="img/ar-light-1600.webp 1600w, img/ar-light-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:-3;--y:-13" data-of="ar-laser" data-ox="-3" data-oy="-13" data-o="3" data-ma="r"><div class="slot"><img src="img/ar-laser-1600.webp" srcset="img/ar-laser-1600.webp 1600w, img/ar-laser-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:0;--y:20" data-of="ar-under-vgrip" data-ox="0" data-oy="20" data-o="4" data-ma="r"><div class="slot"><img src="img/ar-under-vgrip-1600.webp" srcset="img/ar-under-vgrip-1600.webp 1600w, img/ar-under-vgrip-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:3;--y:18" data-of="ar-mag-pmag" data-ox="3" data-oy="18" data-o="5" data-ma="r"><div class="slot"><img src="img/ar-mag-pmag-1600.webp" srcset="img/ar-mag-pmag-1600.webp 1600w, img/ar-mag-pmag-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <div class="layer part" style="--x:5;--y:3" data-of="ar-stock-carbine" data-ox="5" data-oy="3" data-o="6"><div class="slot"><img src="img/ar-stock-carbine-1600.webp" srcset="img/ar-stock-carbine-1600.webp 1600w, img/ar-stock-carbine-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      <span class="mk" data-mk="ar-opt-lpvo" data-cx="56.52" data-cy="30.69" style="--mx:56.52%;--my:13.69%" aria-hidden="true">1</span><span class="mk" data-mk="ar-sup-16" data-cx="16.45" data-cy="41.39" style="--mx:12.45%;--my:31.39%" aria-hidden="true">2</span><span class="mk r" data-mk="ar-light" data-cx="33.98" data-cy="41.23" style="--mx:28.98%;--my:56.23%" aria-hidden="true">3</span><span class="mk r" data-mk="ar-laser" data-cx="41.8" data-cy="40.62" style="--mx:38.80%;--my:27.62%" aria-hidden="true">4</span><span class="mk r" data-mk="ar-under-vgrip" data-cx="43.23" data-cy="49.58" style="--mx:43.23%;--my:69.58%" aria-hidden="true">5</span><span class="mk r" data-mk="ar-mag-pmag" data-cx="58.33" data-cy="60.83" style="--mx:61.33%;--my:78.83%" aria-hidden="true">6</span><span class="mk" data-mk="ar-stock-carbine" data-cx="78.57" data-cy="47.29" style="--mx:83.57%;--my:50.29%" aria-hidden="true">7</span>
+    </div></div>
+    <ol class="states xlist">
+      <li><h3><i>1</i>Optic</h3><span class="price">Mount <b>$20</b> · + zero <b>$40</b> · + dope chart <b>$80</b></span></li>
+      <li><h3><i>2</i>Suppressor</h3></li>
+      <li><h3><i>3</i>Light</h3><span class="price">Mounting <b>$15</b></span></li>
+      <li><h3><i>4</i>Laser</h3><span class="price">Mounting <b>$15</b> · zeroing <b>$25</b>, IR included</span></li>
+      <li><h3><i>5</i>Foregrip</h3></li>
+      <li><h3><i>6</i>Magazine</h3></li>
+      <li><h3><i>7</i>Stock</h3><span class="price">Furniture AR/AK <b>$20</b>, parts extra</span></li>
+    </ol>
+    <p class="xland price"><a href="#build">Build your own</a></p>
+  </div>
+</section>
+
+<section class="bld" id="build" aria-labelledby="h-bld">
+  <div class="intro"><div class="eyebrow">Build yours</div><h2 id="h-bld">Build your AR. Watch it change.</h2></div>
+  <div class="bgrid">
+    <div class="bview">
+      <div class="rig brig" role="img" aria-label="A black AR-pattern rifle as it comes">
+        <div class="layer" data-g="mag" data-v="m30"><div class="slot"><img src="img/ar-mag-m30-1600.webp" srcset="img/ar-mag-m30-1600.webp 1600w, img/ar-mag-m30-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="mag" data-v="pmag"><div class="slot"><img src="img/ar-mag-pmag-1600.webp" srcset="img/ar-mag-pmag-1600.webp 1600w, img/ar-mag-pmag-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="mag" data-v="m20"><div class="slot"><img src="img/ar-mag-m20-1600.webp" srcset="img/ar-mag-m20-1600.webp 1600w, img/ar-mag-m20-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer" data-g="stock" data-v="carbine"><div class="slot"><img src="img/ar-stock-carbine-1600.webp" srcset="img/ar-stock-carbine-1600.webp 1600w, img/ar-stock-carbine-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="stock" data-v="skeleton"><div class="slot"><img src="img/ar-stock-skeleton-1600.webp" srcset="img/ar-stock-skeleton-1600.webp 1600w, img/ar-stock-skeleton-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="stock" data-v="precision"><div class="slot"><img src="img/ar-stock-precision-1600.webp" srcset="img/ar-stock-precision-1600.webp 1600w, img/ar-stock-precision-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer" data-g="barrel" data-v="16"><div class="slot"><img src="img/ar-barrel-16-1600.webp" srcset="img/ar-barrel-16-1600.webp 1600w, img/ar-barrel-16-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="barrel" data-v="18"><div class="slot"><img src="img/ar-barrel-18-1600.webp" srcset="img/ar-barrel-18-1600.webp 1600w, img/ar-barrel-18-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer" data-g="muzzle" data-v="flash" data-len="16"><div class="slot"><img src="img/ar-flash-16-1600.webp" srcset="img/ar-flash-16-1600.webp 1600w, img/ar-flash-16-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="muzzle" data-v="flash" data-len="18"><div class="slot"><img src="img/ar-flash-18-1600.webp" srcset="img/ar-flash-18-1600.webp 1600w, img/ar-flash-18-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="muzzle" data-v="sup" data-len="16"><div class="slot"><img src="img/ar-sup-16-1600.webp" srcset="img/ar-sup-16-1600.webp 1600w, img/ar-sup-16-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="muzzle" data-v="sup" data-len="18"><div class="slot"><img src="img/ar-sup-18-1600.webp" srcset="img/ar-sup-18-1600.webp 1600w, img/ar-sup-18-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer" data-g="finish" data-v="black"><div class="slot"><img src="img/ar-body-black-1600.webp" srcset="img/ar-body-black-1600.webp 1600w, img/ar-body-black-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="finish" data-v="tan"><div class="slot"><img src="img/ar-body-tan-1600.webp" srcset="img/ar-body-tan-1600.webp 1600w, img/ar-body-tan-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="finish" data-v="green"><div class="slot"><img src="img/ar-body-green-1600.webp" srcset="img/ar-body-green-1600.webp 1600w, img/ar-body-green-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="finish" data-v="two"><div class="slot"><img src="img/ar-body-two-1600.webp" srcset="img/ar-body-two-1600.webp 1600w, img/ar-body-two-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="finish" data-v="camo"><div class="slot"><img src="img/ar-body-camo-1600.webp" srcset="img/ar-body-camo-1600.webp 1600w, img/ar-body-camo-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer" data-g="trigger" data-v="std"><div class="slot"><img src="img/ar-trig-std-1600.webp" srcset="img/ar-trig-std-1600.webp 1600w, img/ar-trig-std-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="trigger" data-v="flat"><div class="slot"><img src="img/ar-trig-flat-1600.webp" srcset="img/ar-trig-flat-1600.webp 1600w, img/ar-trig-flat-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="under" data-v="vgrip"><div class="slot"><img src="img/ar-under-vgrip-1600.webp" srcset="img/ar-under-vgrip-1600.webp 1600w, img/ar-under-vgrip-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="under" data-v="agrip"><div class="slot"><img src="img/ar-under-agrip-1600.webp" srcset="img/ar-under-agrip-1600.webp 1600w, img/ar-under-agrip-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="under" data-v="bipod"><div class="slot"><img src="img/ar-under-bipod-1600.webp" srcset="img/ar-under-bipod-1600.webp 1600w, img/ar-under-bipod-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="light" data-v="on"><div class="slot"><img src="img/ar-light-1600.webp" srcset="img/ar-light-1600.webp 1600w, img/ar-light-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="laser" data-v="on"><div class="slot"><img src="img/ar-laser-1600.webp" srcset="img/ar-laser-1600.webp 1600w, img/ar-laser-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="optic" data-v="dot"><div class="slot"><img src="img/ar-opt-dot-1600.webp" srcset="img/ar-opt-dot-1600.webp 1600w, img/ar-opt-dot-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="optic" data-v="lpvo"><div class="slot"><img src="img/ar-opt-lpvo-1600.webp" srcset="img/ar-opt-lpvo-1600.webp 1600w, img/ar-opt-lpvo-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+        <div class="layer off" data-g="optic" data-v="long"><div class="slot"><img src="img/ar-opt-long-1600.webp" srcset="img/ar-opt-long-1600.webp 1600w, img/ar-opt-long-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
+      </div>
+      <p>Concept picture: your rifle, your choices.</p>
+    </div>
+    <div class="bform" role="group" aria-labelledby="h-bld">
+      <fieldset><legend>Finish</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="finish" value="black" data-price="0" checked>Black, as it comes</label>
+        <label class="chip"><input type="radio" name="finish" value="tan" data-price="175" data-label="Cerakote, one color: tan">Tan <b>$175</b></label>
+        <label class="chip"><input type="radio" name="finish" value="green" data-price="175" data-label="Cerakote, one color: OD green">OD green <b>$175</b></label>
+        <label class="chip"><input type="radio" name="finish" value="two" data-price="225" data-label="Cerakote, two color: tan upper, black lower">Two-tone <b>$225</b></label>
+        <label class="chip"><input type="radio" name="finish" value="camo" data-price="300" data-label="Cerakote, pattern: Montana camo">Camo pattern <b>$300</b></label>
+      </div><p class="sub" id="bcamo" hidden>Camo adds <b>+$25</b> to the pattern price.</p></fieldset>
+      <fieldset><legend>Barrel</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="barrel" value="16" checked>16 in</label>
+        <label class="chip"><input type="radio" name="barrel" value="18" data-label="18 in barrel">18 in</label>
+      </div></fieldset>
+      <fieldset><legend>Muzzle</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="muzzle" value="flash" checked>Flash hider</label>
+        <label class="chip"><input type="radio" name="muzzle" value="sup" data-label="Suppressor">Suppressor</label>
+      </div></fieldset>
+      <fieldset><legend>Optic</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="optic" value="none" checked>None</label>
+        <label class="chip"><input type="radio" name="optic" value="dot" data-label="Red dot">Red dot</label>
+        <label class="chip"><input type="radio" name="optic" value="lpvo" data-label="Low-power variable scope">LPVO scope</label>
+        <label class="chip"><input type="radio" name="optic" value="long" data-label="Long-range scope">Long-range scope</label>
+      </div><p class="sub owk">Optic work</p><div class="chips">
+        <label class="chip dis"><input type="radio" name="owork" value="mount" data-price="20" data-label="Optic mount" disabled>Mount <b>$20</b></label>
+        <label class="chip dis"><input type="radio" name="owork" value="zero" data-price="40" data-label="Optic mount + zero" disabled>Mount + zero <b>$40</b></label>
+        <label class="chip dis"><input type="radio" name="owork" value="dope" data-price="80" data-label="Optic mount, zero + dope chart (my ammo)" disabled>+ dope chart, your ammo <b>$80</b></label>
+      </div></fieldset>
+      <fieldset><legend>Under the barrel</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="under" value="none" checked>None</label>
+        <label class="chip"><input type="radio" name="under" value="vgrip" data-label="Vertical foregrip">Vertical grip</label>
+        <label class="chip"><input type="radio" name="under" value="agrip" data-label="Angled foregrip">Angled grip</label>
+        <label class="chip"><input type="radio" name="under" value="bipod" data-label="Bipod">Bipod</label>
+      </div></fieldset>
+      <fieldset><legend>Light and laser</legend><div class="chips">
+        <label class="chip"><input type="checkbox" name="light" value="on" data-price="15" data-label="Light, mounted">Light, mounted <b>$15</b></label>
+        <label class="chip"><input type="checkbox" name="laser" value="on" data-price="15" data-label="Laser, mounted">Laser, mounted <b>$15</b></label>
+        <label class="chip dis"><input type="checkbox" name="lzero" value="on" data-price="25" data-label="Laser zeroed, IR included" disabled>Zero the laser, IR included <b>$25</b></label>
+      </div></fieldset>
+      <fieldset><legend>Stock</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="stock" value="carbine" data-price="0" checked>Carbine, as it comes</label>
+        <label class="chip"><input type="radio" name="stock" value="skeleton" data-price="20" data-label="Skeleton stock fitted (furniture, parts extra)">Skeleton <b>$20</b></label>
+        <label class="chip"><input type="radio" name="stock" value="precision" data-price="20" data-label="Precision stock fitted (furniture, parts extra)">Precision <b>$20</b></label>
+      </div><p class="sub">Furniture, AR/AK: <b>$20</b>, parts extra.</p></fieldset>
+      <fieldset><legend>Trigger</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="trigger" value="std" checked>Standard</label>
+        <label class="chip"><input type="radio" name="trigger" value="flat" data-label="Flat red trigger">Flat red</label>
+      </div></fieldset>
+      <fieldset><legend>Magazine</legend><div class="chips">
+        <label class="chip on"><input type="radio" name="mag" value="m30" checked>30-round aluminum</label>
+        <label class="chip"><input type="radio" name="mag" value="pmag" data-label="30-round tan polymer magazine">30-round tan polymer</label>
+        <label class="chip"><input type="radio" name="mag" value="m20" data-label="20-round magazine">20-round</label>
+      </div></fieldset>
+      <div class="total" aria-live="polite"><span>Estimate</span><b id="btot">$0</b><small>FMC's posted AR prices. Parts and ammo extra. Options without a posted price are not in the estimate.</small></div>
+      <button type="button" class="btn solid" id="bsend">Put this build in my request</button>
+      <p class="bmsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="pin band" id="about" style="--len:170vh" aria-labelledby="h-abt">
+  <div class="stage">
+    <div class="slot"><div class="dp low" data-n="5"><img src="img/fmc-10-promise-L1-1600.webp" srcset="img/fmc-10-promise-L1-1600.webp 1600w, img/fmc-10-promise-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="The Clark Fork River bending through golden cottonwoods and pine-covered mountains near Frenchtown at dusk" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-10-promise-L2-1600.webp" srcset="img/fmc-10-promise-L2-1600.webp 1600w, img/fmc-10-promise-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.25" loading="lazy" decoding="async"><img src="img/fmc-10-promise-L3-1600.webp" srcset="img/fmc-10-promise-L3-1600.webp 1600w, img/fmc-10-promise-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-10-promise-L4-1600.webp" srcset="img/fmc-10-promise-L4-1600.webp 1600w, img/fmc-10-promise-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-10-promise-L5-1600.webp" srcset="img/fmc-10-promise-L5-1600.webp 1600w, img/fmc-10-promise-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+    <div class="tint"></div>
+    <div class="inner">
+      <div class="eyebrow"><span class="pill">About</span></div>
+      <h2 id="h-abt">A Montana tank commander at the bench.</h2>
+      <ul class="cards">
+        <li><b>Montana</b><span>Raised hunting and backpacking the state</span></li>
+        <li><b>12 yrs</b><span>Army Tank Commander on the Abrams</span></li>
+        <li><b>A.S.</b><span>Firearms Technology, SDI</span></li>
+        <li><b>15+ yrs</b><span>Hands-on with firearms</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="row" aria-label="From the field">
+  <figure class="rv"><div class="slot"><div class="dp low" data-n="5"><img src="img/fmc-18-about-field-L1-1600.webp" srcset="img/fmc-18-about-field-L1-1600.webp 1600w, img/fmc-18-about-field-L1-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="A scoped bolt-action rifle on a bipod in tall golden prairie grass with binoculars in the foreground" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-18-about-field-L2-1600.webp" srcset="img/fmc-18-about-field-L2-1600.webp 1600w, img/fmc-18-about-field-L2-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.2" loading="lazy" decoding="async"><img src="img/fmc-18-about-field-L3-1600.webp" srcset="img/fmc-18-about-field-L3-1600.webp 1600w, img/fmc-18-about-field-L3-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-18-about-field-L4-1600.webp" srcset="img/fmc-18-about-field-L4-1600.webp 1600w, img/fmc-18-about-field-L4-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-18-about-field-L5-1600.webp" srcset="img/fmc-18-about-field-L5-1600.webp 1600w, img/fmc-18-about-field-L5-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.9" loading="lazy" decoding="async"></div></div><figcaption>Hunting and backpacking across Montana</figcaption></figure>
+  <figure class="rv"><div class="slot"><div class="dp low" data-n="5"><img src="img/fmc-19-about-tank-L1-1600.webp" srcset="img/fmc-19-about-tank-L1-1600.webp 1600w, img/fmc-19-about-tank-L1-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="A desert-tan main battle tank parked on a sandy training range" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-19-about-tank-L2-1600.webp" srcset="img/fmc-19-about-tank-L2-1600.webp 1600w, img/fmc-19-about-tank-L2-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-19-about-tank-L3-1600.webp" srcset="img/fmc-19-about-tank-L3-1600.webp 1600w, img/fmc-19-about-tank-L3-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-19-about-tank-L4-1600.webp" srcset="img/fmc-19-about-tank-L4-1600.webp 1600w, img/fmc-19-about-tank-L4-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.7" loading="lazy" decoding="async"><img src="img/fmc-19-about-tank-L5-1600.webp" srcset="img/fmc-19-about-tank-L5-1600.webp 1600w, img/fmc-19-about-tank-L5-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.7" loading="lazy" decoding="async"></div></div><figcaption>Small arms to large-bore artillery</figcaption></figure>
+  <figure class="rv"><div class="slot"><div class="dp low" data-n="5"><img src="img/fmc-20-about-tank-run-L1-1600.webp" srcset="img/fmc-20-about-tank-run-L1-1600.webp 1600w, img/fmc-20-about-tank-run-L1-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="A desert-tan main battle tank crossing a dusty range, raising a plume of dust" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-20-about-tank-run-L2-1600.webp" srcset="img/fmc-20-about-tank-run-L2-1600.webp 1600w, img/fmc-20-about-tank-run-L2-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.3" loading="lazy" decoding="async"><img src="img/fmc-20-about-tank-run-L3-1600.webp" srcset="img/fmc-20-about-tank-run-L3-1600.webp 1600w, img/fmc-20-about-tank-run-L3-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-20-about-tank-run-L4-1600.webp" srcset="img/fmc-20-about-tank-run-L4-1600.webp 1600w, img/fmc-20-about-tank-run-L4-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.7" loading="lazy" decoding="async"><img src="img/fmc-20-about-tank-run-L5-1600.webp" srcset="img/fmc-20-about-tank-run-L5-1600.webp 1600w, img/fmc-20-about-tank-run-L5-4k.webp 3840w" sizes="(max-width:760px) 100vw, 33vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div><figcaption>Now restoring heritage pieces</figcaption></figure>
+</div>
+
+<section class="contact" id="contact" aria-labelledby="h-con">
+  <div class="slot"><div class="dp low" data-n="5"><img src="img/fmc-11-contact-L1-1600.webp" srcset="img/fmc-11-contact-L1-1600.webp 1600w, img/fmc-11-contact-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="A snowy western Montana meadow below pine trees and a long ridge at blue hour" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-11-contact-L2-1600.webp" srcset="img/fmc-11-contact-L2-1600.webp 1600w, img/fmc-11-contact-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.25" loading="lazy" decoding="async"><img src="img/fmc-11-contact-L3-1600.webp" srcset="img/fmc-11-contact-L3-1600.webp 1600w, img/fmc-11-contact-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-11-contact-L4-1600.webp" srcset="img/fmc-11-contact-L4-1600.webp 1600w, img/fmc-11-contact-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-11-contact-L5-1600.webp" srcset="img/fmc-11-contact-L5-1600.webp 1600w, img/fmc-11-contact-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2160" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
+  <div class="tint"></div>
+  <div class="inner">
+    <div>
+      <div class="eyebrow"><span class="pill">Contact</span></div>
+      <h2 id="h-con">Have a project in mind?</h2>
+      <a class="bigcall" href="tel:+14066902925" aria-label="Call or text FMC Gunsmithing at (406) 690-2925">(406) 690-2925</a>
+      <ul class="hours"><li><span>Call or text</span><span>Mon–Fri 9–5</span></li><li><span>Saturday</span><span>9–12</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+    </div>
+    <form class="card" id="req" novalidate aria-labelledby="f-h">
+      <h3 id="f-h">Tell us about the firearm</h3>
+      <p class="note">Preview only: this form sends nothing.</p>
+      <div class="two"><label>First name<input name="first" autocomplete="given-name" required></label><label>Last name<input name="last" autocomplete="family-name" required></label></div>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>The firearm and the job (optional)<textarea name="job" rows="3"></textarea></label>
+      <button type="button" id="send">Request a free consult</button>
+      <p class="done" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <p>FMC Gunsmithing · near Frenchtown, Missoula County, Montana · <a href="tel:+14066902925">(406) 690-2925</a> · <a href="https://www.instagram.com/fmcgunsmithing" rel="noopener">Instagram</a></p>
+  <p>Preview concept by Forever Gold AI, not the live site. Every picture on this preview is a concept image made with Google Gemini, not a photograph of FMC's work.</p>
+</footer>
+<script>
+/* scroll-engine.js: FGA's tested scroll engine for pinned scenes and chapter stacks.
+ * Source: Platinum Peak Roofing rev 7b (commit ca14c5d, live) with the Bozeman Realty fixes of 2026-12-23.
+ * Inline it as a classic <script> (offline previews have no module loader), with scroll-engine.css,
+ * then:
+ *
+ *   var E = SE.create({ header: 'header', hero: '#top', demo: '.demo' });
+ *   E.stacks('.stackx');                                       // every chapter stack on the page
+ *   E.pinned('#land', '.stage', function (p, now) { ... });    // any custom pinned scene, p = 0..1
+ *   E.onStill(function () { ... });                            // clear inline styles for the plain layout
+ *   E.onLayout(function () { ... });                           // re-measure after a real resize
+ *   E.start();
+ *
+ * Working demo: scroll-engine-demo.html (run it through scripts/srcdoc-qa.js).
+ *
+ * Rules this engine enforces. Each one cost a revision (references/quality-bar.md, motion.md):
+ *  - One requestAnimationFrame loop: read every rect first, then write. Skip the frame when
+ *    scrollY has not changed.
+ *  - Everything is a pure function of the scroll position: no timers, snap, smoothing,
+ *    or wheel/touch capture. A fast fling must never skip a chapter.
+ *  - The still layout (html without .motion) is for prefers-reduced-motion AND for phones held
+ *    sideways, (orientation: landscape) and (max-height: 500px), switched live on rotation.
+ *  - Phone toolbars resize the window while scrolling. Height-only changes under 160 px never
+ *    re-measure the page; they only repaint (parts with a resize() hook redraw).
+ *  - Pinch zoom (visualViewport.scale > 1.01) pauses the loop, so a zoomed page does not jitter.
+ *  - A section that is not actually pinned (a no-WebGL fallback with height:auto) reads
+ *    progress 0. Dividing a sub-pixel offset by ~1 px left the Bozeman hero heading at 64%.
+ *  - The chapter number comes from the scroll position, never from which frame is most opaque
+ *    (Bozeman's counter read "1 / 5" halfway into chapter 2).
+ *  - A faded frame gets visibility:hidden, so its invisible buttons cannot catch clicks or focus.
+ *    Frames are pointer-events:none in motion mode, so caption buttons need
+ *    .fc .acts{pointer-events:auto} (in scroll-engine.css).
+ *  - Captions hand off in turn: the old one leaves in the first half of the cross-fade, the new
+ *    one arrives in the second. Two texts never cross-fade in the same spot.
+ *  - The header is clear over the hero and turns .solid once the hero has mostly left.
+ *
+ * FMC build (2026-12-24): a frame's picture may be a .dp group of registered depth layers. The stack moves the
+ * group exactly as it moved the single <img>; the page script adds the per-layer "comes toward you" depth.
+ *
+ * Stack modes (data-mode on .stackx):
+ *  fade   pictures cross-fade, each with a slow push-in (default)
+ *  morph  one shared camera push, so a building changes in place between matched states
+ *  depth  the incoming sample rises from behind, the outgoing one flies past to the right
+ *  fly    forward flight: each picture grows through its chapter, then rushes past the camera;
+ *         an optional .cloud layer peaks at every hand-off
+ *  calm   FMC, 2026-12-25: no camera move at all, only a cross-fade. Thomas: pictures "too zoomed in", the scroll
+ *         "jumps" and "goes the wrong direction". The picture never grows, flies or slides; the page script's depth
+ *         layers carry the only motion. Phones and tablets get the heading/caption band below the split width.
+ *
+ * data-fw on .stackx: the cross-fade width as a share of one chapter (default SE.FW, 0.22). A short window swaps the
+ * picture in ~170 px and then holds it still for the rest of the chapter, which reads as a jump followed by a
+ * dead zone. FMC's calm stacks use 0.6 with 65vh chapters (measured: no 150 px stretch without visible change).
+ * data-split on a calm .stackx: the viewport width from which the picture fills the right of the stage and the
+ * words take the left column (default 1100, matching the template CSS). Narrower screens get the band.
+ */
+(function (W) {
+  'use strict';
+  var D = document, html = D.documentElement;
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return [].slice.call((r || D).querySelectorAll(s)); }
+  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+  function band(p, a, b) { return clamp((p - a) / (b - a), 0, 1); }
+  function ease(t) { return t * t * (3 - 2 * t); }
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function decodeOne(img) {
+    if (img.decode) return img.decode().catch(function () {});
+    return new Promise(function (r) { if (img.complete) r(); else { img.onload = r; img.onerror = r; } });
+  }
+  var SE = W.SE = { $: $, $$: $$, clamp: clamp, band: band, ease: ease, lerp: lerp, decodeOne: decodeOne, FW: 0.22 };
+
+  SE.create = function (o) {
+    o = o || {};
+    var E = { still: true, hh: 64, parts: [] }, stillFns = [], layoutFns = [];
+    var header = $(o.header || 'header'), hero = o.hero ? $(o.hero) : null, demo = o.demo ? $(o.demo) : null;
+    var mq = W.matchMedia(o.reduce || '(prefers-reduced-motion: reduce)');
+    var shortMq = W.matchMedia(o.short || '(orientation: landscape) and (max-height: 500px)');
+    var dirty = true, ticking = false, lastY = -1, solid = null;
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+    E.req = req;
+    E.touch = function () { dirty = true; req(); };
+    // 0 when the section's top meets `top`, 1 when its sticky stage reaches the section's end
+    E.pin = function (sec, stage, top) {
+      var sp = sec.offsetHeight - stage.offsetHeight;
+      return sp < 2 ? 0 : clamp((top - sec.getBoundingClientRect().top) / sp, 0, 1);
+    };
+    // a part: { read(vh) -> state, or null to skip this frame; write(state, now); reset(); resize() }
+    E.add = function (part) { E.parts.push(part); return part; };
+    E.pinned = function (sec, stage, fn, opt) {
+      sec = typeof sec === 'string' ? $(sec) : sec;
+      stage = typeof stage === 'string' ? $(stage, sec) : stage;
+      opt = opt || {};
+      var last = -1;
+      return E.add({
+        read: function (vh) {
+          var r = sec.getBoundingClientRect();
+          if (r.top > vh * (opt.ahead || 2.5) || r.bottom < -vh) return null; // far away: skip the work
+          return E.pin(sec, stage, opt.top == null ? E.hh : opt.top);
+        },
+        write: function (p, now) { if (p !== last) { last = p; fn(p, now); } },
+        reset: function () { last = -1; if (opt.reset) opt.reset(); },
+        resize: function () { last = -1; } // the toolbar changed the stage height: draw again
+      });
+    };
+    E.stacks = function (sel) {
+      return $$(sel || '.stackx').map(function (el) {
+        var s = Stack(el, E);
+        E.add({
+          read: function (vh) { return { near: el.getBoundingClientRect().top < vh * 2.5, p: E.pin(el, s.stage, E.hh) }; },
+          write: function (q) { if (q.near) s.start(); s.paint(q.p); },
+          reset: s.reset
+        });
+        return s;
+      });
+    };
+    E.onStill = function (fn) { stillFns.push(fn); };
+    E.onLayout = function (fn) { layoutFns.push(fn); };
+
+    function frame(now) {
+      ticking = false;
+      var vh = W.innerHeight, t = now || performance.now();
+      if (hero && header) {
+        var s = hero.getBoundingClientRect().bottom < E.hh + vh * (o.solidAt == null ? 0.2 : o.solidAt);
+        if (s !== solid) { solid = s; header.classList.toggle('solid', s); }
+      }
+      if (E.still) return;
+      if (W.visualViewport && W.visualViewport.scale > 1.01) return;
+      var y = W.scrollY;
+      if (y === lastY && !dirty) return;
+      lastY = y; dirty = false;
+      var states = E.parts.map(function (p) { return p.read ? p.read(vh) : true; });           // read everything,
+      E.parts.forEach(function (p, i) { if (states[i] !== null && p.write) p.write(states[i], t); }); // then write
+    }
+    function layout() {
+      if (header) { E.hh = header.offsetHeight; html.style.setProperty('--h', E.hh + 'px'); }
+      if (demo) html.style.setProperty('--demo', demo.offsetHeight + 'px');
+      layoutFns.forEach(function (f) { f(); });
+      E.parts.forEach(function (p) { if (p.reset) p.reset(); });
+      dirty = true; req();
+    }
+    function apply() {
+      E.still = mq.matches || shortMq.matches;
+      html.classList.toggle('motion', !E.still);
+      if (E.still) stillFns.forEach(function (f) { f(); });
+      layout();
+    }
+    E.layout = layout;
+    E.start = function () {
+      [mq, shortMq].forEach(function (m) { if (m.addEventListener) m.addEventListener('change', apply); else if (m.addListener) m.addListener(apply); });
+      W.addEventListener('scroll', req, { passive: true });
+      var rz = 0, lw0 = W.innerWidth, lh0 = W.innerHeight;
+      W.addEventListener('resize', function () {
+        var w = W.innerWidth, h = W.innerHeight;
+        if (w === lw0 && Math.abs(h - lh0) < 160) { E.parts.forEach(function (p) { if (p.resize) p.resize(); }); dirty = true; req(); return; }
+        lw0 = w; lh0 = h; clearTimeout(rz); rz = setTimeout(layout, 120);
+      });
+      if (W.visualViewport) W.visualViewport.addEventListener('resize', req);
+      W.addEventListener('pageshow', function () { dirty = true; req(); });
+      apply();
+      return E;
+    };
+    return E;
+  };
+
+  function Stack(el, E) {
+    var FW = +el.getAttribute('data-fw') || SE.FW, mode = el.getAttribute('data-mode') || 'fade', st = $('.sstage', el), head = $('.shead', el), frs = $$('.fr', el), n = frs.length;
+    var imgs = frs.map(function (f) { return $('.dp', f) || $('img', f); }), caps = frs.map(function (f) { return $('.fc', f); }), phs = frs.map(function (f) { return $('.ph', f); });
+    var rail = $('.rail', el), ticks = rail ? $$('i', rail) : [], num = rail ? $('b', rail) : null, chips = $$('.chip', el), cloud = $('.cloud', el);
+    var last = -1, on = -1, started = false;
+    function start() {
+      if (started) return; started = true;
+      $$('img', el).concat(cloud ? [cloud] : []).forEach(function (m) { if (m) { m.loading = 'eager'; decodeOne(m); } }); // every layer
+    }
+    function mark(k) {
+      if (k === on) return; on = k;
+      if (num) num.textContent = String(k + 1);
+      ticks.forEach(function (t, j) { t.classList.toggle('on', j <= k); });
+      chips.forEach(function (c, j) { c.setAttribute('aria-current', j === k ? 'true' : 'false'); });
+      // phones show the chips as a swipe row: keep the current one in view
+      var row = chips.length ? chips[0].parentNode : null;
+      if (row && chips[k] && row.scrollWidth > row.clientWidth + 2) {
+        var rr = row.getBoundingClientRect(), cr = chips[k].getBoundingClientRect();
+        row.scrollBy({ left: Math.round(cr.left + cr.width / 2 - rr.left - rr.width / 2), behavior: 'smooth' });
+      }
+    }
+    function reset() {
+      frs.concat(imgs, caps, phs, [cloud]).forEach(function (x) { if (x) x.removeAttribute('style'); });
+      last = -1; on = -1; mark(0);
+      // phones: the picture band fills exactly the space between the heading and the tallest caption
+      // (calm: window width like the CSS media query, so a classic scrollbar cannot split the two decisions)
+      var wide = mode === 'calm' ? W.innerWidth >= (+el.getAttribute('data-split') || 1100) : st.clientWidth >= 900;
+      if (E.still || mode === 'fade' || mode === 'fly' || !head || wide) return;
+      var H = st.clientHeight, top = head.offsetTop + head.offsetHeight + 10, low = 0;
+      caps.forEach(function (c) { if (c) low = Math.max(low, H - c.offsetTop); });
+      var bottom = Math.max(0, Math.min(H - top - 90, low + 10));
+      phs.forEach(function (p) { if (p) { p.style.top = top + 'px'; p.style.bottom = bottom + 'px'; } });
+    }
+    function rise(x, i) { return i === 0 ? 1 : ease(band(x, i - FW / 2, i + FW / 2)); }
+    function paint(p) {
+      if (p === last) return; last = p;
+      var x = p * n, zoom = 1 + 0.07 * (x / n), i, r, nx, v;
+      for (i = 0; i < n; i++) {
+        r = rise(x, i); nx = i < n - 1 ? rise(x, i + 1) : 0;
+        // a frame fully covered by the next one drops to zero, so only two ever overlap
+        v = mode === 'depth' ? r * (1 - nx) : (nx >= 1 ? 0 : r);
+        frs[i].style.opacity = v.toFixed(3);
+        frs[i].style.visibility = v > 0 ? 'visible' : 'hidden';
+        if (mode === 'depth') {
+          if (phs[i]) phs[i].style.transform = 'translate(' + (nx * 16).toFixed(2) + '%,' + ((1 - r) * 6).toFixed(2) + '%) scale(' + ((0.55 + 0.45 * r) * (1 + 0.5 * nx)).toFixed(4) + ')';
+          frs[i].style.zIndex = nx > 0 ? '3' : '2';
+        } else if (imgs[i] && mode !== 'calm') {
+          if (mode === 'morph') imgs[i].style.transform = 'scale(' + zoom.toFixed(4) + ')';
+          else if (mode === 'fly') imgs[i].style.transform = 'scale(' + ((1 + 0.14 * clamp(x - i + FW / 2, 0, 1 + FW) / (1 + FW)) * (1 + 0.6 * nx)).toFixed(4) + ')';
+          else imgs[i].style.transform = 'scale(' + (1.07 - 0.07 * band(x, i - FW / 2, i + 1 + FW / 2)).toFixed(4) + ')';
+        }
+        if (caps[i]) {
+          var ci = i === 0 ? 1 : ease(band(x, i, i + FW / 2)), co = i < n - 1 ? ease(band(x, i + 1 - FW / 2, i + 1)) : 0;
+          caps[i].style.opacity = (ci * (1 - co)).toFixed(3);
+          caps[i].style.transform = 'translateY(' + ((1 - ci) * 22 - co * 22).toFixed(1) + 'px)';
+        }
+      }
+      if (cloud) {
+        // one cloud bank per hop: it peaks at the hand-off and swells toward the camera; alternate hops are mirrored
+        var k = clamp(Math.round(x), 1, n - 1), d = x - k, c = 1 - clamp(Math.abs(d) / (FW * 0.9), 0, 1), s = 1.15 + 1.5 * band(d, -FW, FW);
+        cloud.style.opacity = (ease(c) * 0.92).toFixed(3); cloud.style.visibility = c > 0 ? 'visible' : 'hidden';
+        cloud.style.transform = 'scale(' + (k % 2 ? s : -s).toFixed(4) + ',' + s.toFixed(4) + ')';
+      }
+      mark(clamp(Math.floor(x), 0, n - 1)); // from the position, never from opacity
+    }
+    chips.forEach(function (c, k) {
+      c.addEventListener('click', function () {
+        if (E.still) { frs[k].scrollIntoView({ block: 'center' }); return; }
+        var top = el.getBoundingClientRect().top + W.scrollY, s = el.offsetHeight - st.offsetHeight;
+        W.scrollTo({ top: Math.round(top - E.hh + s * (k + 0.5) / n), behavior: 'smooth' });
+      });
+    });
+    return { el: el, stage: st, start: start, reset: reset, paint: paint };
+  }
+})(window);
+
+(function () {
+  var $ = SE.$, $$ = SE.$$, band = SE.band, ease = SE.ease, clamp = SE.clamp;
+  var html = document.documentElement;
+  var E = SE.create({ header: 'header', hero: '#top', demo: '.demo' });
+  function len(sec) { sec.style.height = html.classList.contains('motion') ? sec.style.getPropertyValue('--len') : ''; }
+  var pins = $$('.pin'); E.onLayout(function () { pins.forEach(len); });
+
+  // depth: inside a .dp group, layer i (data-d 0 = background drop .. 1 = nearest) grows by k*d*t, so the
+  // picture comes toward the visitor with the scroll while the backdrop barely moves. No-op on flat pictures.
+  function depth(el, t, k) {
+    if (!el || !el.classList.contains('dp')) return;
+    var ls = el._l || (el._l = $$('img', el).map(function (m) { return [m, +m.getAttribute('data-d') || 0]; }));
+    for (var i = 0; i < ls.length; i++) if (ls[i][1]) ls[i][0].style.transform = 'scale(' + (1 + k * ls[i][1] * t).toFixed(4) + ')';
+  }
+  function flat() { $$('.dp img').forEach(function (m) { m.style.transform = ''; }); }
+  function pic(sel) { var s = $(sel); return s ? s.firstElementChild : null; }  // the picture inside a slot: img or .dp
+
+  // Motion budget (Thomas, 2026-12-25: "too zoomed in", "zoom out so you can see the whole gun", the scroll "jumps"
+  // and "scrolls too far without the imaging changing"): no picture is scaled as a whole any more. The background
+  // drop never moves; only the nearer depth layers come toward you, a few percent, spread over the whole scene,
+  // so every scroll step changes something and no firearm is pushed past the frame.
+  var K = { hero: 0.06, stack: 0.08, wipe: 0.05, band: 0.06, row: 0.06, contact: 0.08 };
+
+  // hero: the nearer layers come toward you while the headline drifts up and fades from the first scroll on
+  var hImg = pic('.hero .slot'), hCopy = $('.hero .copy'), hero = $('#top');
+  E.pinned(hero, '.stage', function (p) {
+    depth(hImg, ease(p), K.hero);
+    var f = band(p, 0.05, 0.7), o = 1 - f;
+    hCopy.style.opacity = o.toFixed(3); hCopy.style.visibility = o > 0 ? 'visible' : 'hidden';
+    hCopy.style.transform = 'translateY(' + (-28 * ease(f)).toFixed(1) + 'px)';
+  }, { top: 0 });
+
+  E.stacks('.stackx');
+  // stacks: each frame's layers come toward you through its own chapter (morph shares one camera)
+  $$('.stackx').forEach(function (el) {
+    var st = $('.sstage', el), mode = el.getAttribute('data-mode'), dps = $$('.fr', el).map(function (f) { return $('.dp', f); }), n = dps.length, FW = +el.getAttribute('data-fw') || SE.FW;
+    if (!dps.some(Boolean)) return;
+    var k = K.stack;
+    E.add({
+      read: function (vh) { var r = el.getBoundingClientRect(); return (r.top > vh * 2.5 || r.bottom < -vh) ? null : E.pin(el, st, E.hh); },
+      write: function (p) { var x = p * n; dps.forEach(function (d, i) { depth(d, mode === 'morph' ? p : clamp((x - i + FW / 2) / (1 + FW), 0, 1), k); }); }
+    });
+  });
+
+  // repair: the rusted rifle wipes away left to right
+  var wsec = $('#repair'), before = $('#repair .before'), aft = pic('#repair .after'), edge = $('#repair .edge');
+  E.pinned(wsec, '.stage', function (p) {
+    var x = ease(band(p, 0.06, 0.9)) * 100;
+    if (before) before.style.clipPath = 'inset(0 0 0 ' + x.toFixed(2) + '%)';
+    edge.style.left = x.toFixed(2) + '%'; edge.style.opacity = (x > 0.5 && x < 99.5) ? '1' : '0';
+    var bi = before && before.firstElementChild;
+    [aft, bi].forEach(function (m) { depth(m, p, K.wipe); }); // both sides share one depth so the edge lines up
+  });
+
+  // cerakote: the same rifle changes coat in place while it turns slightly in 3D
+  var csec = $('#cerakote'), cl = $$('#cerakote .rig .slot'), clayer = $('#cerakote .rig .layer'), cst = $$('#cerakote .states li');
+  E.pinned(csec, '.stage', function (p) {
+    var n = cl.length, x = band(p, 0.06, 0.94) * (n - 1);
+    cl.forEach(function (s, i) {
+      var v = i === 0 ? 1 : ease(band(x, i - 0.5, i));
+      var nx = i < n - 1 ? ease(band(x, i + 0.5, i + 1)) : 0;
+      s.style.opacity = (v * (nx >= 1 ? 0 : 1)).toFixed(3);
+    });
+    clayer.style.transform = 'rotateY(' + ((p - 0.5) * 8).toFixed(2) + 'deg) rotateX(3deg) scale(' + (0.96 + 0.04 * p).toFixed(4) + ')';
+    var k = clamp(Math.round(x), 0, n - 1);
+    cst.forEach(function (li, j) { li.classList.toggle('on', j === k); });
+  });
+
+  // optics: the scope settles onto the base, then the promise lands
+  var osec = $('#custom'), scope = $('#custom .scope'), olayer = $$('#custom .rig .layer'), land = $('#custom .land');
+  E.pinned(osec, '.stage', function (p) {
+    var d = ease(band(p, 0.08, 0.5));
+    scope.style.transform = 'translateY(' + (-60 * (1 - d)).toFixed(2) + '%)';
+    scope.style.opacity = ease(band(p, 0.1, 0.34)).toFixed(3);
+    olayer.forEach(function (l) { l.style.transform = (l === scope ? scope.style.transform + ' ' : '') + 'scale(' + (0.97 + 0.03 * p).toFixed(4) + ')'; });
+    land.style.opacity = ease(band(p, 0.52, 0.7)).toFixed(3);
+  });
+
+  // promise band: the river pushes in, the cards light one by one
+  var bsec = $('#about'), bImg = pic('#about .slot'), cards = $$('#about .cards li');
+  E.pinned(bsec, '.stage', function (p) {
+    depth(bImg, p, K.band);
+    cards.forEach(function (c, i) {
+      var v = ease(band(p, 0.08 + i * 0.2, 0.24 + i * 0.2));
+      c.style.opacity = v.toFixed(3); c.style.transform = 'translateY(' + ((1 - v) * 16).toFixed(1) + 'px) scale(' + (0.96 + 0.04 * v).toFixed(4) + ')';
+    });
+  });
+
+  // everything else grows in place as it enters (never slides across other text)
+  var rv = $$('.rv'), rvp = rv.map(function (el) { return $('.dp', el); }), con = $('#contact'), cImg = pic('#contact .slot');
+  E.add({
+    read: function (vh) { return { vh: vh, r: rv.map(function (el) { return el.getBoundingClientRect(); }), c: con.getBoundingClientRect() }; },
+    write: function (s) {
+      rv.forEach(function (el, i) {
+        var r = s.r[i], v = ease(clamp((s.vh - r.top) / (s.vh * 0.55), 0, 1));
+        el.style.opacity = (0.15 + 0.85 * v).toFixed(3); el.style.transform = 'scale(' + (0.96 + 0.04 * v).toFixed(4) + ')';
+        depth(rvp[i], clamp((s.vh - r.top) / (s.vh + r.height), 0, 1), K.row);
+      });
+      // contact: the snowy meadow comes toward you while the form holds still
+      if (cImg) depth(cImg, clamp((s.vh - s.c.top) / (s.vh + s.c.height * 0.6), 0, 1), K.contact);
+    },
+    reset: function () { rv.concat(cImg ? [cImg] : []).forEach(function (el) { el.removeAttribute('style'); }); }
+  });
+
+  // add-ons: the AR's parts leave in turn (optic, suppressor, light, laser, foregrip, magazine, stock), hold apart
+  // with their prices lit, then return in reverse
+  var xsec = $('#addons'), xspin = $('#addons .spin'), xwhole = $('#addons .whole'), xland = $('#addons .xland');
+  var xparts = $$('#addons .part').map(function (el) {
+    return { el: el, o: +el.getAttribute('data-o'), x: +el.getAttribute('data-ox'), y: +el.getAttribute('data-oy'), mk: $('.mk[data-mk="' + el.getAttribute('data-of') + '"]', xsec) };
+  });
+  var xli = $$('#addons .xlist li'), xstep = Math.min(0.05, 0.21 / Math.max(1, xparts.length - 1));
+  E.pinned(xsec, '.stage', function (p) {
+    var most = 0;
+    xparts.forEach(function (q) {
+      var a = 0.06 + q.o * xstep, b = 0.9 - q.o * xstep;
+      var s = ease(band(p, a, a + 0.16)) * (1 - ease(band(p, b - 0.16, b)));
+      most = Math.max(most, s);
+      q.el.style.transform = 'translate(' + (s * q.x).toFixed(2) + '%,' + (s * q.y).toFixed(2) + '%)';
+      if (q.mk && q.mk.hasAttribute('data-cx')) {
+        q.mk.style.left = (+q.mk.getAttribute('data-cx') + s * q.x).toFixed(2) + '%';
+        q.mk.style.top = (+q.mk.getAttribute('data-cy') + s * q.y).toFixed(2) + '%';
+        q.mk.style.opacity = band(s, 0.6, 1).toFixed(3);
+      }
+      if (xli[q.o]) xli[q.o].classList.toggle('on', s > 0.5);
+    });
+    if (xwhole) xwhole.style.opacity = (1 - band(most, 0, 0.08)).toFixed(3);
+    xspin.style.transform = 'rotateY(' + ((p - 0.5) * 8).toFixed(2) + 'deg) rotateX(3deg) scale(' + (0.96 + 0.06 * p).toFixed(4) + ')';
+    xland.style.opacity = ease(band(p, 0.9, 0.97)).toFixed(3);
+  });
+
+  E.onStill(function () {
+    [hImg, hCopy, before, aft, edge, clayer, scope, land, bImg, xwhole, xspin, xland].concat(cl, olayer, cards, rv).forEach(function (el) { if (el) el.removeAttribute('style'); });
+    var bi = before && before.firstElementChild; if (bi) bi.removeAttribute('style');
+    // add-ons still layout: parts shown apart (CSS --x/--y), markers at their resting spots, every price lit
+    xparts.forEach(function (q) { q.el.style.transform = ''; if (q.mk) { q.mk.style.left = ''; q.mk.style.top = ''; q.mk.style.opacity = ''; } });
+    xli.forEach(function (li) { li.classList.remove('on'); });
+    flat();
+    pins.forEach(len);
+  });
+
+  // strip pause control (keyboard and touch)
+  var strip = $('.strip'), pb = $('.strip .pause');
+  pb.addEventListener('click', function () { var on = strip.classList.toggle('paused'); pb.setAttribute('aria-pressed', on); pb.textContent = on ? 'Play' : 'Pause'; });
+
+  // demo form: keeps the draft, never transmits
+  var f = $('#req'), done = $('#req .done');
+  try { var saved = JSON.parse(sessionStorage.getItem('fmc-draft') || '{}'); Object.keys(saved).forEach(function (k) { if (f.elements[k]) f.elements[k].value = saved[k]; }); } catch (e) {}
+  f.addEventListener('input', function () { var o = {}; ['first', 'last', 'email', 'phone', 'job'].forEach(function (k) { o[k] = f.elements[k].value; }); try { sessionStorage.setItem('fmc-draft', JSON.stringify(o)); } catch (e) {} });
+  $('#send').addEventListener('click', function () {
+    var miss = ['first', 'last', 'email', 'phone'].filter(function (k) { return !f.elements[k].value.trim(); });
+    if (miss.length) { done.style.color = '#8a2b1a'; done.textContent = 'Please fill in your ' + miss.map(function (k) { return { first: 'first name', last: 'last name', email: 'email', phone: 'phone' }[k]; }).join(', ') + '.'; f.elements[miss[0]].focus(); return; }
+    done.style.color = ''; done.textContent = 'Preview only: nothing was sent. On the live site this goes straight to FMC.';
+  });
+
+  // build yours: the AR shows every pick; only FMC's posted prices count toward the estimate; nothing is sent
+  var bv = $('#build'), btot = $('#btot'), bmsg = $('#build .bmsg'), brig = $('#build .brig'), blay = $$('#build .brig .layer'), bitems = [];
+  var BN = { black: 'black', tan: 'tan', green: 'OD green', two: 'two-tone', camo: 'Montana camo' };
+  function bval(n) { var i = $('input[name="' + n + '"]:checked', bv); return i ? i.value : ''; }
+  function bsel() {
+    var opt = bval('optic'), ow = $$('input[name="owork"]', bv), las = $('input[name="laser"]', bv), lz = $('input[name="lzero"]', bv);
+    ow.forEach(function (i) { i.disabled = opt === 'none'; if (i.disabled) i.checked = false; });
+    if (opt !== 'none' && !ow.some(function (i) { return i.checked; })) ow[0].checked = true;
+    lz.disabled = !las.checked; if (lz.disabled) lz.checked = false;
+    var st = { finish: bval('finish'), barrel: bval('barrel'), muzzle: bval('muzzle'), optic: opt, under: bval('under'), stock: bval('stock'),
+      trigger: bval('trigger'), mag: bval('mag'), light: bval('light'), laser: bval('laser') };
+    blay.forEach(function (l) {
+      var len = l.getAttribute('data-len');
+      l.classList.toggle('off', st[l.getAttribute('data-g')] !== l.getAttribute('data-v') || (!!len && len !== st.barrel));
+    });
+    bitems = $$('input:checked', bv).filter(function (i) { return i.hasAttribute('data-label'); }).map(function (i) {
+      return { label: i.getAttribute('data-label'), price: i.hasAttribute('data-price') ? +i.getAttribute('data-price') : null };
+    });
+    var camo = st.finish === 'camo';
+    if (camo) bitems.splice(1, 0, { label: 'Camo', price: 25 });
+    $('#bcamo').hidden = !camo;
+    btot.textContent = '$' + bitems.reduce(function (a, i) { return a + (i.price || 0); }, 0);
+    // the picture's label says what is shown, not what it costs
+    var look = $$('input:checked', bv).filter(function (i) { return i.hasAttribute('data-label') && !/^(finish|owork|lzero)$/.test(i.name); })
+      .map(function (i) { return i.getAttribute('data-label').replace(/\s*\(.*?\)/g, '').replace(/, mounted| fitted/g, '').toLowerCase(); });
+    brig.setAttribute('aria-label', 'An AR-pattern rifle in ' + BN[st.finish] + (look.length ? ' with ' + look.join(', ') : ''));
+    $$('.chip', bv).forEach(function (l) { var i = l.querySelector('input'); l.classList.toggle('on', i.checked); l.classList.toggle('dis', i.disabled); });
+    bmsg.textContent = '';
+  }
+  bv.addEventListener('change', bsel);
+  $('#bsend').addEventListener('click', function () {
+    if (!bitems.length) { bmsg.textContent = 'Pick a finish or an option first.'; return; }
+    var lines = bitems.map(function (i) { return i.label + (i.price ? ' ($' + i.price + ')' : ''); });
+    f.elements.job.value = 'My AR build: ' + lines.join('; ') + '. Estimate ' + btot.textContent + ' at FMC\'s posted AR prices. Parts and ammo extra.';
+    f.dispatchEvent(new Event('input', { bubbles: true }));
+    bmsg.textContent = 'Added to the request form below.';
+    $('#contact').scrollIntoView({ behavior: E.still ? 'auto' : 'smooth', block: 'start' });
+    f.elements.first.focus({ preventScroll: true });
+  });
+  bsel();
+
+  // pistols: pick a color and slide only / full; the picture and FMC's posted pistol price follow
+  var pv = $('#pistols'), pl = $$('#pistols .prig .layer'), prig = $('#pistols .prig'), ptot = $('#ptot'), pwhat = $('#pwhat');
+  var PP = { bronze: [100, 125, 'One color'], tan: [100, 125, 'One color'], two: [125, 150, 'Two color'], camo: [150, 175, 'Pattern'] };
+  var PN = { bronze: 'burnt bronze', tan: 'tan', two: 'two tones, a black slide on a tan frame', camo: 'Montana camo' };
+  function psel() {
+    var col = $('input[name="pcol"]:checked', pv).value, slide = $('input[name="pcov"][value="slide"]', pv), full = $('input[name="pcov"][value="full"]', pv);
+    slide.disabled = col === 'two'; if (slide.disabled && slide.checked) full.checked = true;
+    $('#ptwo').hidden = col !== 'two';
+    var cov = full.checked ? 'full' : 'slide', pr = PP[col][cov === 'full' ? 1 : 0];
+    pl.forEach(function (l) { l.classList.toggle('off', l.getAttribute('data-p') !== cov + '-' + col); });
+    ptot.textContent = '$' + (pr + (col === 'camo' ? 25 : 0));
+    pwhat.textContent = PP[col][2] + ', ' + (cov === 'full' ? 'full pistol' : 'slide only') + (col === 'camo' ? ': $' + pr + ' + camo $25' : '');
+    prig.setAttribute('aria-label', 'A polymer pistol with ' + (cov === 'full' ? 'slide and frame' : 'its slide') + ' in ' + PN[col]);
+    $$('.chip', pv).forEach(function (l) { var i = l.querySelector('input'); l.classList.toggle('on', i.checked); l.classList.toggle('dis', i.disabled); });
+  }
+  pv.addEventListener('change', psel);
+  psel();
+
+  E.start();
+})();
+</script>
+</body>
+</html>
