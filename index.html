@@ -76,16 +76,36 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacin
 
 /* demo bar + header */
 .demo{position:relative;z-index:60;background:#1a1712;color:#d9cfbd;font:400 12.5px/1.4 var(--sans);text-align:center;padding:7px 14px;border-bottom:1px solid rgba(201,173,114,.25)}
-header{display:flex;align-items:center;gap:18px;min-height:64px;padding:8px max(16px,4vw);padding-top:max(8px,env(safe-area-inset-top))}
-.brand{flex:1 1 auto;min-width:0;text-decoration:none;display:flex;flex-direction:column;line-height:1.05}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;min-height:64px;padding:8px max(16px,4vw);padding-top:max(8px,env(safe-area-inset-top))}
+.brand{flex:1 1 0;min-width:0;text-decoration:none;display:flex;flex-direction:column;line-height:1.05}
 .brand b{font:400 22px/1 var(--serif);letter-spacing:.01em;color:#fff}
 .brand small{font:500 10px/1.3 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--accent);margin-top:4px}
-nav{display:flex;gap:22px}
-nav a{text-decoration:none;font:400 14px/1 var(--sans);letter-spacing:.06em;color:#e9e1d2;padding:16px 0}
+/* section tabs (Thomas, 2026-12-25: "more tabs at the top, so you don't do all the scrolling"). Wide screens: one
+   row between the name and Call Now. Narrower screens and phones: a second header row of pills that swipes
+   sideways. The section on screen is lit and kept in view (page script). */
+nav{display:flex;gap:clamp(12px,1.2vw,22px)}
+nav a{flex:0 0 auto;text-decoration:none;font:400 14px/1 var(--sans);letter-spacing:.05em;color:#e9e1d2;padding:15px 0;white-space:nowrap;border-bottom:1px solid transparent}
 nav a:hover{color:#fff}
+nav a[aria-current]{color:var(--accent);border-bottom-color:var(--accent)}
+nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (max-width:1279px){
+  nav{order:3;flex:1 0 100%;min-width:0;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;margin:2px calc(-1 * max(16px,4vw)) 0;padding:0 max(16px,4vw) 6px;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 max(16px,4vw),#000 calc(100% - max(16px,4vw)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 max(16px,4vw),#000 calc(100% - max(16px,4vw)),transparent 100%)}
+  nav::-webkit-scrollbar{display:none}
+  nav a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid rgba(243,235,221,.24);border-radius:999px;background:rgba(8,7,6,.55);font-size:13.5px}
+  nav a[aria-current]{border-color:var(--accent);background:rgba(201,173,114,.18);color:#fff}
+  nav a:focus-visible{outline-offset:-3px}  /* inside the pill, so the swipe row never clips it */
+}
+/* phone on its side: a second header row would take a third of the short screen, so the pills swipe inside the
+   top row between the name and Call Now */
+@media (max-width:1279px) and (orientation:landscape) and (max-height:500px){
+  header{flex-wrap:nowrap}
+  .brand{flex:0 0 auto}
+  nav{order:0;flex:1 1 auto;margin:0;padding:0 12px}
+  nav{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%)}
+}
 .call{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;min-height:48px;min-width:48px;padding:0 18px;border-radius:999px;background:var(--bone);color:#17130c;text-decoration:none;font:500 15px/1 var(--sans);white-space:nowrap}
 .call svg{width:17px;height:17px;flex:0 0 auto}
-@media (max-width:980px){nav{display:none}}
 @media (max-width:560px){.call .num{display:none}}
 @media (max-width:420px){.brand b{font-size:19px}.brand small{font-size:9px;letter-spacing:.2em}.call{padding:0 14px}}
 @media (max-width:340px){.call svg{display:none}}
@@ -174,6 +194,21 @@ html:not(.motion) .wipe .pics .slot{position:relative;aspect-ratio:16/9}
 .rig .layer{position:absolute;inset:0;transform-style:preserve-3d}
 .rig .slot{position:absolute;inset:0;overflow:visible}
 .rig .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+/* backdrops (Thomas, 2026-12-25: "not just black", a color "for the best fit" so each gun pops). Every cut-out gun
+   sits on a plain color panel picked for its finish: black on warm bone, tan and bronze on slate blue, two-tone on
+   light steel, camo on light stone, OD green on clay. Picked from a side-by-side trial of every finish on nine
+   colors. Pickers switch the color with the finish; the Cerakote scene blends it with the scroll. A layout color
+   behind the Gemini picture, never a drawn surface or scene. */
+:root{--bone1:#e6dcc8;--bone2:#8c7f69;--slate1:#8698a8;--slate2:#2f3a44;--steel1:#bac7d1;--steel2:#5f707d;--stone1:#d5d3cc;--stone2:#7d7b74;--clay1:#c9a183;--clay2:#6e4e3a}
+@property --bd1{syntax:'<color>';inherits:true;initial-value:#e6dcc8}
+@property --bd2{syntax:'<color>';inherits:true;initial-value:#8c7f69}
+[data-bd="bone"]{--bd1:var(--bone1);--bd2:var(--bone2)}
+[data-bd="slate"]{--bd1:var(--slate1);--bd2:var(--slate2)}
+[data-bd="steel"]{--bd1:var(--steel1);--bd2:var(--steel2)}
+[data-bd="stone"]{--bd1:var(--stone1);--bd2:var(--stone2)}
+[data-bd="clay"]{--bd1:var(--clay1);--bd2:var(--clay2)}
+.bd{background:radial-gradient(ellipse 72% 90% at 50% 50%,var(--bd1) 0%,var(--bd2) 100%);border-radius:10px;box-shadow:0 22px 50px rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.06);transition:--bd1 .45s ease,--bd2 .45s ease}
+@media (prefers-reduced-motion:reduce){.bd{transition:none}}
 .states{list-style:none;margin:0 auto;padding:0 max(18px,5vw) 4vh;max-width:1180px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .states li{border-top:1px solid rgba(243,235,221,.2);padding-top:12px;transition:border-color .3s}
 .states li h3{font:400 20px/1.2 var(--serif);margin:0 0 4px}
@@ -186,11 +221,33 @@ html.motion .coat .rig .slot:first-child{opacity:1}
 html:not(.motion) .coat .rig{display:grid;grid-template-columns:1fr 1fr;gap:10px;aspect-ratio:auto;perspective:none}
 html:not(.motion) .coat .rig .layer{position:static;display:contents}
 html:not(.motion) .coat .rig .slot{position:relative;aspect-ratio:16/5.5}
+/* each coat's own backdrop; in motion the page script blends the panel color between coats with the scroll */
+.coat .rig .slot:nth-child(1){--bd1:var(--bone1);--bd2:var(--bone2)}   /* bare steel: bone */
+.coat .rig .slot:nth-child(2){--bd1:var(--slate1);--bd2:var(--slate2)} /* burnt bronze: slate */
+.coat .rig .slot:nth-child(3){--bd1:var(--steel1);--bd2:var(--steel2)} /* black action, tan stock: steel */
+.coat .rig .slot:nth-child(4){--bd1:var(--stone1);--bd2:var(--stone2)} /* camo: stone */
+html.motion .coat .rig.bd{transition:none}
+.coat .rig.bd .layer{inset:0 3%}  /* the long rifle never touches the panel edge */
+html:not(.motion) .coat .rig.bd{background:none;box-shadow:none;border-radius:0}
+html:not(.motion) .coat .rig .slot{background:radial-gradient(ellipse 72% 90% at 50% 50%,var(--bd1) 0%,var(--bd2) 100%);border-radius:8px}
 @media (max-width:760px){.states{grid-template-columns:1fr 1fr;gap:12px 14px}.states li h3{font-size:17px}}
+/* phones: the four coat names in one row and only the lit coat's prices, in one reserved spot, so the whole scene fits
+   a short phone under the taller header (the tab row). Still layout keeps the full 2 x 2 list. */
+@media (max-width:600px){
+  html.motion .coat .states{position:relative;grid-template-columns:repeat(4,1fr);gap:8px;padding-bottom:calc(4vh + 64px)}
+  html.motion .coat .states li{padding-top:8px}
+  html.motion .coat .states li h3{font-size:15px;line-height:1.15;margin:0}
+  html.motion .coat .states li .price{position:absolute;left:max(18px,5vw);right:max(18px,5vw);bottom:4vh;height:60px;font-size:13.5px;line-height:1.5;color:#e6dccb;opacity:0;transition:opacity .25s}
+  html.motion .coat .states li.on .price{opacity:1}
+}
 .optic .rig .scope{will-change:transform,opacity}
 html.motion .optic .rig{max-height:54vh}
-.optic .land{text-align:center;font:400 clamp(22px,3vw,34px)/1.2 var(--serif);color:var(--accent);margin:0}
-html.motion .optic .land{opacity:0}
+/* the scope slides in from the panel's top edge (never floats behind the header); with the big heading gone the
+   scene sits in the middle of the screen */
+.optic .rig.bd{overflow:hidden}
+html.motion .optic .stage{display:flex;flex-direction:column;justify-content:center}
+html.motion .optic .scene-head{padding-top:0;margin-bottom:1vh}
+.scene-head h2.eyebrow{font:500 12px/1.4 var(--sans);letter-spacing:.24em;margin:0 0 8px}
 .plist{list-style:none;margin:2vh auto 0;padding:0 max(18px,5vw) 5vh;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px}
 
 /* add-ons: the fully built rifle pulls apart into priced parts, holds, then goes back together */
@@ -201,7 +258,7 @@ html.motion .xpl .scene-head{padding-top:3vh}
 .xrig .part{transform:translate(calc(var(--x,0) * 1%),calc(var(--y,0) * 1%))}
 html.motion .xrig .part{transform:none}
 html:not(.motion) .xrig .whole{display:none}
-.mk{position:absolute;left:var(--mx);top:var(--my);z-index:6;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--accent);color:#17130c;font:500 13px/26px var(--sans);text-align:center;box-shadow:0 0 0 4px rgba(201,173,114,.25)}
+.mk{position:absolute;left:var(--mx);top:var(--my);z-index:6;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--accent);color:#17130c;font:500 13px/26px var(--sans);text-align:center;box-shadow:0 0 0 2px #17130c,0 0 0 5px rgba(201,173,114,.35)}
 .mk.r{margin-left:5px}  /* small parts: the number sits just right of the part, never on it */
 .mk[hidden]{display:none}
 html.motion .mk{opacity:0}
@@ -223,6 +280,7 @@ html.motion .xland{opacity:0}
   .xlist li .price{font-size:12.5px;line-height:1.4}
   .xpl .scene-head{padding-top:3vh}
   html.motion .xpl .stage{display:flex;flex-direction:column;justify-content:center}
+  html.motion .xrig{width:min(92vw,calc((100svh - var(--h,64px) - 336px) * 16 / 9))}  /* the end link stays on a 320 x 568 phone under the tab row */
 }
 @media (max-width:380px){.xpl .scene-head p{display:none}}
 
@@ -251,7 +309,7 @@ html.motion .xland{opacity:0}
 .pform .sub{font-size:14px;color:#bfb4a1;margin:8px 0 0}
 .pform .total{margin-bottom:6px}
 @media (prefers-reduced-motion:reduce){.prig .layer{transition:none}}
-@media (max-width:860px){.pgrid{grid-template-columns:1fr;gap:10px;align-items:start}.prig{margin:0 calc(-1 * max(18px,5vw));width:auto;position:sticky;top:var(--h,64px);z-index:5;background:#0d0c0a;box-shadow:0 10px 18px -12px #000}}
+@media (max-width:860px){.pgrid{grid-template-columns:1fr;gap:10px;align-items:start}.prig{margin:0 calc(-1 * max(18px,5vw));width:auto;position:sticky;top:var(--h,64px);z-index:5;border-radius:0;box-shadow:0 10px 18px -12px #000}}
 
 /* build yours: pick the job, then what rides along; the rifle shows every choice */
 .bld{background:#0d0c0a;padding-bottom:12vh}
@@ -281,7 +339,7 @@ html.motion .xland{opacity:0}
 .total b{font:400 40px/1 var(--serif);color:#fff}
 .total small{flex-basis:100%;color:#bfb4a1;font-size:13.5px}
 .bmsg{font-size:14px;color:#e2b9a8;min-height:1.4em;margin:8px 0 0}
-@media (max-width:860px){.bgrid{grid-template-columns:1fr;gap:14px}.bview{top:var(--h,64px);z-index:5;background:#0d0c0a;margin:0 calc(-1 * max(18px,5vw));padding:4px 0 6px;box-shadow:0 10px 18px -12px #000}.bview p{display:none}}
+@media (max-width:860px){.bgrid{grid-template-columns:1fr;gap:14px}.bview{top:var(--h,64px);z-index:5;background:#0d0c0a;margin:0 calc(-1 * max(18px,5vw));padding:4px 0 6px;box-shadow:0 10px 18px -12px #000}.bview p{display:none}.bview .brig.bd{border-radius:0}}
 /* phone on its side: picture left (sticky), choices right, so the picture never fills the short screen */
 @media (max-width:860px) and (orientation:landscape) and (max-height:520px){.bgrid{grid-template-columns:1.05fr .95fr;gap:16px}.bview{margin:0;padding:6px 0;box-shadow:none}.pgrid{grid-template-columns:1.1fr .9fr;align-items:center}.prig{margin:0;width:100%;position:relative;box-shadow:none}}
 @media (max-width:520px){.opts2{grid-template-columns:1fr}}
@@ -374,7 +432,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 <div class="demo" role="note">Design preview for FMC Gunsmithing by Forever Gold AI. Concept images; the form sends nothing.</div>
 <header>
   <a class="brand" href="#top" aria-label="FMC Gunsmithing, back to top"><b>FMC Gunsmithing</b><small>Field-grade Montana Customs</small></a>
-  <nav aria-label="Sections"><a href="#repair">Repair</a><a href="#cerakote">Cerakote</a><a href="#custom">Custom</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="#repair">Repair</a><a href="#cerakote">Cerakote</a><a href="#pistols">Pistols</a><a href="#custom">Customize</a><a href="#addons">Add-ons</a><a href="#build">Build yours</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   <a class="call" href="tel:+14066902925" aria-label="Call or text FMC Gunsmithing at (406) 690-2925"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now<span class="num">&nbsp;(406) 690-2925</span></a>
 </header>
 <main id="main">
@@ -439,7 +497,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 <section class="pin coat float" id="cerakote" style="--len:290vh" aria-labelledby="h-cer">
   <div class="stage">
     <div class="scene-head"><div class="eyebrow">Cerakote</div><h2 id="h-cer">Same rifle. Four lives.</h2><p>Stripped, degreased, coated, baked. No maintenance.</p></div>
-    <div class="rig"><div class="layer">
+    <div class="rig bd"><div class="layer">
       <div class="slot"><img src="img/rifle-bare-1600.webp" srcset="img/rifle-bare-1600.webp 1600w, img/rifle-bare-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A slim bolt-action rifle stripped to bare bead-blasted steel" loading="lazy" decoding="async"></div>
       <div class="slot"><img src="img/rifle-one-1600.webp" srcset="img/rifle-one-1600.webp 1600w, img/rifle-one-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="The same rifle in one continuous burnt bronze ceramic coat" loading="lazy" decoding="async"></div>
       <div class="slot"><img src="img/rifle-two-1600.webp" srcset="img/rifle-two-1600.webp 1600w, img/rifle-two-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="The same rifle with a black action and a tan stock" loading="lazy" decoding="async"></div>
@@ -457,7 +515,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 <section class="pis" id="pistols" aria-labelledby="h-pis">
   <div class="intro"><div class="eyebrow">Pistols</div><h2 id="h-pis">Slide only, or the whole pistol.</h2></div>
   <div class="pgrid">
-    <div class="rig prig" style="--pa:2290/1640;--pl:-34.06%;--pt:-20.12%;--pw:167.69%;--ph:131.71%" role="img" aria-label="A polymer pistol with its slide in burnt bronze">
+    <div class="rig prig bd" data-bd="slate" style="--pa:2290/1640;--pl:-34.06%;--pt:-20.12%;--pw:167.69%;--ph:131.71%" role="img" aria-label="A polymer pistol with its slide in burnt bronze">
       <div class="layer" data-p="slide-bronze"><div class="slot"><img src="img/pistol-slide-bronze-1600.webp" srcset="img/pistol-slide-bronze-1600.webp 1600w, img/pistol-slide-bronze-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
       <div class="layer off" data-p="slide-tan"><div class="slot"><img src="img/pistol-slide-tan-1600.webp" srcset="img/pistol-slide-tan-1600.webp 1600w, img/pistol-slide-tan-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
       <div class="layer off" data-p="slide-camo"><div class="slot"><img src="img/pistol-slide-camo-1600.webp" srcset="img/pistol-slide-camo-1600.webp 1600w, img/pistol-slide-camo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
@@ -498,12 +556,11 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 
 <section class="pin optic float" id="custom" style="--len:200vh" aria-labelledby="h-opt">
   <div class="stage">
-    <div class="scene-head"><div class="eyebrow">Optics mounting</div><h2 id="h-opt">Level. Tight. Zeroed.</h2><p>Iron sights to high-end glass.</p></div>
-    <div class="rig">
+    <div class="scene-head"><h2 class="eyebrow" id="h-opt">Optics mounting</h2><p>Iron sights to high-end glass.</p></div>
+    <div class="rig bd" data-bd="slate">
       <div class="layer"><div class="slot"><img src="img/ar-tan-whole-1600.webp" srcset="img/ar-tan-whole-1600.webp 1600w, img/ar-tan-whole-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A tan AR-pattern rifle with a bare top rail" loading="lazy" decoding="async"></div></div>
       <div class="layer scope"><div class="slot"><img src="img/ar-opt-lpvo-1600.webp" srcset="img/ar-opt-lpvo-1600.webp 1600w, img/ar-opt-lpvo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A low-power variable riflescope on a one-piece mount settling onto the rail" loading="lazy" decoding="async"></div></div>
     </div>
-    <p class="land">Level and tight, whatever the job.</p>
     <ul class="plist price"><li>Mount <b>$20</b></li><li>Mount + zero <b>$40</b></li><li>Mount, zero + dope chart <b>$80</b></li></ul>
   </div>
 </section>
@@ -524,7 +581,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 <section class="pin float xpl" id="addons" style="--len:380vh" aria-labelledby="h-xpl">
   <div class="stage">
     <div class="scene-head"><div class="eyebrow">Add-ons</div><h2 id="h-xpl">Pull it apart. Put it back.</h2><p>Seven add-ons. FMC's posted prices where listed.</p></div>
-    <div class="rig xrig"><div class="spin">
+    <div class="rig xrig bd" data-bd="bone"><div class="spin">
       <div class="layer"><div class="slot"><img src="img/ar-body-black-1600.webp" srcset="img/ar-body-black-1600.webp 1600w, img/ar-body-black-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A black AR-pattern rifle built up with a scope, suppressor, light, laser, foregrip, tan magazine and carbine stock" loading="lazy" decoding="async"></div></div>
       <div class="layer"><div class="slot"><img src="img/ar-barrel-16-1600.webp" srcset="img/ar-barrel-16-1600.webp 1600w, img/ar-barrel-16-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
       <div class="layer"><div class="slot"><img src="img/ar-flash-16-1600.webp" srcset="img/ar-flash-16-1600.webp 1600w, img/ar-flash-16-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
@@ -555,7 +612,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
   <div class="intro"><div class="eyebrow">Build yours</div><h2 id="h-bld">Build your AR. Watch it change.</h2></div>
   <div class="bgrid">
     <div class="bview">
-      <div class="rig brig" role="img" aria-label="A black AR-pattern rifle as it comes">
+      <div class="rig brig bd" data-bd="bone" role="img" aria-label="A black AR-pattern rifle as it comes">
         <div class="layer" data-g="mag" data-v="m30"><div class="slot"><img src="img/ar-mag-m30-1600.webp" srcset="img/ar-mag-m30-1600.webp 1600w, img/ar-mag-m30-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
         <div class="layer off" data-g="mag" data-v="pmag"><div class="slot"><img src="img/ar-mag-pmag-1600.webp" srcset="img/ar-mag-pmag-1600.webp 1600w, img/ar-mag-pmag-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
         <div class="layer off" data-g="mag" data-v="m20"><div class="slot"><img src="img/ar-mag-m20-1600.webp" srcset="img/ar-mag-m20-1600.webp 1600w, img/ar-mag-m20-4k.webp 3840w" sizes="(max-width:860px) 100vw, 58vw" width="3840" height="2160" alt="" aria-hidden="true" loading="lazy" decoding="async"></div></div>
@@ -988,27 +1045,38 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
   });
 
   // cerakote: the same rifle changes coat in place while it turns slightly in 3D
-  var csec = $('#cerakote'), cl = $$('#cerakote .rig .slot'), clayer = $('#cerakote .rig .layer'), cst = $$('#cerakote .states li');
+  var csec = $('#cerakote'), cl = $$('#cerakote .rig .slot'), clayer = $('#cerakote .rig .layer'), cst = $$('#cerakote .states li'), crig = $('#cerakote .rig'), cbd = null;
+  // each coat's backdrop colors, read once from the CSS (registered colors compute to rgb(); unregistered to hex)
+  function rgb(v) {
+    v = (v || '').trim();
+    if (v.charAt(0) === '#') { if (v.length === 4) v = '#' + v[1] + v[1] + v[2] + v[2] + v[3] + v[3]; return [1, 3, 5].map(function (i) { return parseInt(v.substr(i, 2), 16); }); }
+    var m = v.match(/[\d.]+/g); return m && m.length >= 3 ? m.slice(0, 3).map(Number) : [12, 11, 9];
+  }
+  function mix(a, b, w) { return a.map(function (c, i) { return c + (b[i] - c) * w; }); }
+  function css(c) { return 'rgb(' + c.map(Math.round).join(',') + ')'; }
   E.pinned(csec, '.stage', function (p) {
     var n = cl.length, x = band(p, 0.06, 0.94) * (n - 1);
+    cbd = cbd || cl.map(function (s) { var cs = getComputedStyle(s); return [rgb(cs.getPropertyValue('--bd1')), rgb(cs.getPropertyValue('--bd2'))]; });
+    var c1 = cbd[0][0], c2 = cbd[0][1];
     cl.forEach(function (s, i) {
       var v = i === 0 ? 1 : ease(band(x, i - 0.5, i));
       var nx = i < n - 1 ? ease(band(x, i + 0.5, i + 1)) : 0;
       s.style.opacity = (v * (nx >= 1 ? 0 : 1)).toFixed(3);
+      if (i) { c1 = mix(c1, cbd[i][0], v); c2 = mix(c2, cbd[i][1], v); }  // each coat paints over the last
     });
+    crig.style.setProperty('--bd1', css(c1)); crig.style.setProperty('--bd2', css(c2));
     clayer.style.transform = 'rotateY(' + ((p - 0.5) * 8).toFixed(2) + 'deg) rotateX(3deg) scale(' + (0.96 + 0.04 * p).toFixed(4) + ')';
     var k = clamp(Math.round(x), 0, n - 1);
     cst.forEach(function (li, j) { li.classList.toggle('on', j === k); });
   });
 
-  // optics: the scope settles onto the base, then the promise lands
-  var osec = $('#custom'), scope = $('#custom .scope'), olayer = $$('#custom .rig .layer'), land = $('#custom .land');
+  // optics: the scope settles onto the tan AR
+  var osec = $('#custom'), scope = $('#custom .scope'), olayer = $$('#custom .rig .layer');
   E.pinned(osec, '.stage', function (p) {
     var d = ease(band(p, 0.08, 0.5));
     scope.style.transform = 'translateY(' + (-60 * (1 - d)).toFixed(2) + '%)';
     scope.style.opacity = ease(band(p, 0.1, 0.34)).toFixed(3);
     olayer.forEach(function (l) { l.style.transform = (l === scope ? scope.style.transform + ' ' : '') + 'scale(' + (0.97 + 0.03 * p).toFixed(4) + ')'; });
-    land.style.opacity = ease(band(p, 0.52, 0.7)).toFixed(3);
   });
 
   // promise band: the river pushes in, the cards light one by one
@@ -1064,7 +1132,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
   });
 
   E.onStill(function () {
-    [hImg, hCopy, before, aft, edge, clayer, scope, land, bImg, xwhole, xspin, xland].concat(cl, olayer, cards, rv).forEach(function (el) { if (el) el.removeAttribute('style'); });
+    [hImg, hCopy, before, aft, edge, clayer, crig, scope, bImg, xwhole, xspin, xland].concat(cl, olayer, cards, rv).forEach(function (el) { if (el) el.removeAttribute('style'); });
     var bi = before && before.firstElementChild; if (bi) bi.removeAttribute('style');
     // add-ons still layout: parts shown apart (CSS --x/--y), markers at their resting spots, every price lit
     xparts.forEach(function (q) { q.el.style.transform = ''; if (q.mk) { q.mk.style.left = ''; q.mk.style.top = ''; q.mk.style.opacity = ''; } });
@@ -1090,6 +1158,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
   // build yours: the AR shows every pick; only FMC's posted prices count toward the estimate; nothing is sent
   var bv = $('#build'), btot = $('#btot'), bmsg = $('#build .bmsg'), brig = $('#build .brig'), blay = $$('#build .brig .layer'), bitems = [];
   var BN = { black: 'black', tan: 'tan', green: 'OD green', two: 'two-tone', camo: 'Montana camo' };
+  var BD = { black: 'bone', tan: 'slate', green: 'clay', two: 'steel', camo: 'stone' };  // the backdrop that makes each finish pop
   function bval(n) { var i = $('input[name="' + n + '"]:checked', bv); return i ? i.value : ''; }
   function bsel() {
     var opt = bval('optic'), ow = $$('input[name="owork"]', bv), las = $('input[name="laser"]', bv), lz = $('input[name="lzero"]', bv);
@@ -1112,6 +1181,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
     // the picture's label says what is shown, not what it costs
     var look = $$('input:checked', bv).filter(function (i) { return i.hasAttribute('data-label') && !/^(finish|owork|lzero)$/.test(i.name); })
       .map(function (i) { return i.getAttribute('data-label').replace(/\s*\(.*?\)/g, '').replace(/, mounted| fitted/g, '').toLowerCase(); });
+    brig.setAttribute('data-bd', BD[st.finish] || 'bone');
     brig.setAttribute('aria-label', 'An AR-pattern rifle in ' + BN[st.finish] + (look.length ? ' with ' + look.join(', ') : ''));
     $$('.chip', bv).forEach(function (l) { var i = l.querySelector('input'); l.classList.toggle('on', i.checked); l.classList.toggle('dis', i.disabled); });
     bmsg.textContent = '';
@@ -1140,13 +1210,32 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
     pl.forEach(function (l) { l.classList.toggle('off', l.getAttribute('data-p') !== cov + '-' + col); });
     ptot.textContent = '$' + (pr + (col === 'camo' ? 25 : 0));
     pwhat.textContent = PP[col][2] + ', ' + (cov === 'full' ? 'full pistol' : 'slide only') + (col === 'camo' ? ': $' + pr + ' + camo $25' : '');
+    prig.setAttribute('data-bd', { bronze: 'slate', tan: 'slate', two: 'steel', camo: 'stone' }[col]);
     prig.setAttribute('aria-label', 'A polymer pistol with ' + (cov === 'full' ? 'slide and frame' : 'its slide') + ' in ' + PN[col]);
     $$('.chip', pv).forEach(function (l) { var i = l.querySelector('input'); l.classList.toggle('on', i.checked); l.classList.toggle('dis', i.disabled); });
   }
   pv.addEventListener('change', psel);
   psel();
 
+  // section tabs: the last section whose top has passed a third of the way down the screen is lit; on the swipe
+  // row its pill slides into view. Reads only, once per frame, in motion and still layouts alike.
+  var tnav = $('header nav'), tabs = $$('a', tnav), tsec = tabs.map(function (a) { return $(a.getAttribute('href')); }), ton = -2, tq = 0;
+  function spy() {
+    tq = 0;
+    var lim = E.hh + innerHeight * 0.33, k = -1;
+    tsec.forEach(function (s, i) { if (s && s.getBoundingClientRect().top <= lim) k = i; });
+    if (k === ton) return; ton = k;
+    tabs.forEach(function (a, i) { if (i === k) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    if (tnav.scrollWidth > tnav.clientWidth + 2) {
+      var nr = tnav.getBoundingClientRect(), ar = (tabs[k] || tabs[0]).getBoundingClientRect();
+      tnav.scrollBy({ left: Math.round(ar.left + ar.width / 2 - nr.left - nr.width / 2), behavior: E.still ? 'auto' : 'smooth' });
+    }
+  }
+  addEventListener('scroll', function () { if (!tq) tq = requestAnimationFrame(spy); }, { passive: true });
+  addEventListener('resize', function () { ton = -2; if (!tq) tq = requestAnimationFrame(spy); });
+
   E.start();
+  spy();
 })();
 </script>
 </body>
