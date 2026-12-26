@@ -188,7 +188,7 @@ html:not(.motion) .wipe .tag,html:not(.motion) .wipe .edge{display:none}
 html:not(.motion) .wipe .pics{display:flex;flex-direction:column;aspect-ratio:auto}
 html:not(.motion) .wipe .pics .slot{position:relative;aspect-ratio:16/9}
 
-/* cerakote coat cycle + optic drop: cut-out rifles floating on the dark page */
+/* cerakote coat cycle: the cut-out rifle on its backdrop */
 .float{background:radial-gradient(ellipse at 50% 58%,#2b241c 0%,#14110d 55%,#0b0a08 100%)}
 .rig{position:relative;width:min(1180px,92vw);aspect-ratio:16/5.5;margin:2vh auto 0;perspective:1400px}
 .rig .layer{position:absolute;inset:0;transform-style:preserve-3d}
@@ -240,15 +240,6 @@ html:not(.motion) .coat .rig .slot{background:radial-gradient(ellipse 72% 90% at
   html.motion .coat .states li .price{position:absolute;left:max(18px,5vw);right:max(18px,5vw);bottom:4vh;height:60px;font-size:13.5px;line-height:1.5;color:#e6dccb;opacity:0;transition:opacity .25s}
   html.motion .coat .states li.on .price{opacity:1}
 }
-.optic .rig .scope{will-change:transform,opacity}
-html.motion .optic .rig{max-height:54vh}
-/* the scope slides in from the panel's top edge (never floats behind the header); with the big heading gone the
-   scene sits in the middle of the screen */
-.optic .rig.bd{overflow:hidden}
-html.motion .optic .stage{display:flex;flex-direction:column;justify-content:center}
-html.motion .optic .scene-head{padding-top:0;margin-bottom:1vh}
-.scene-head h2.eyebrow{font:500 12px/1.4 var(--sans);letter-spacing:.24em;margin:0 0 8px}
-.plist{list-style:none;margin:2vh auto 0;padding:0 max(18px,5vw) 5vh;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px}
 
 /* add-ons: the fully built rifle pulls apart into priced parts, holds, then goes back together */
 .xrig{aspect-ratio:16/9}
@@ -432,7 +423,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
 <div class="demo" role="note">Design preview for FMC Gunsmithing by Forever Gold AI. Concept images; the form sends nothing.</div>
 <header>
   <a class="brand" href="#top" aria-label="FMC Gunsmithing, back to top"><b>FMC Gunsmithing</b><small>Field-grade Montana Customs</small></a>
-  <nav aria-label="Sections"><a href="#repair">Repair</a><a href="#cerakote">Cerakote</a><a href="#pistols">Pistols</a><a href="#custom">Customize</a><a href="#addons">Add-ons</a><a href="#build">Build yours</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="#repair">Repair</a><a href="#cerakote">Cerakote</a><a href="#pistols">Pistols</a><a href="#setup">Customize</a><a href="#addons">Add-ons</a><a href="#build">Build yours</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   <a class="call" href="tel:+14066902925" aria-label="Call or text FMC Gunsmithing at (406) 690-2925"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now<span class="num">&nbsp;(406) 690-2925</span></a>
 </header>
 <main id="main">
@@ -466,7 +457,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
     <figure class="fr"><div class="ph"><div class="dp" data-n="5"><img src="img/fmc-13-svc-cerakote-L1-1600.webp" srcset="img/fmc-13-svc-cerakote-L1-1600.webp 1600w, img/fmc-13-svc-cerakote-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A custom AR-pattern rifle in a sky blue and burnt orange ceramic coating standing on its bipod on a plank table" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L2-1600.webp" srcset="img/fmc-13-svc-cerakote-L2-1600.webp 1600w, img/fmc-13-svc-cerakote-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L3-1600.webp" srcset="img/fmc-13-svc-cerakote-L3-1600.webp 1600w, img/fmc-13-svc-cerakote-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.5" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L4-1600.webp" srcset="img/fmc-13-svc-cerakote-L4-1600.webp 1600w, img/fmc-13-svc-cerakote-L4-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"><img src="img/fmc-13-svc-cerakote-L5-1600.webp" srcset="img/fmc-13-svc-cerakote-L5-1600.webp 1600w, img/fmc-13-svc-cerakote-L5-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="0.75" loading="lazy" decoding="async"></div></div>
       <figcaption class="fc"><div class="n">Cerakote</div><h3>A new coat of armor</h3><div class="acts"><a class="btn" href="#cerakote">See coatings</a></div></figcaption></figure>
     <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-14-svc-custom-L1-1600.webp" srcset="img/fmc-14-svc-custom-L1-1600.webp 1600w, img/fmc-14-svc-custom-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A flat dark earth pistol with a red dot optic, weapon light and red controls on a walnut table" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-14-svc-custom-L2-1600.webp" srcset="img/fmc-14-svc-custom-L2-1600.webp 1600w, img/fmc-14-svc-custom-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-14-svc-custom-L3-1600.webp" srcset="img/fmc-14-svc-custom-L3-1600.webp 1600w, img/fmc-14-svc-custom-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
-      <figcaption class="fc"><div class="n">Customization</div><h3>Make a stock firearm yours</h3><div class="acts"><a class="btn" href="#custom">See options</a></div></figcaption></figure>
+      <figcaption class="fc"><div class="n">Customization</div><h3>Make a stock firearm yours</h3><div class="acts"><a class="btn" href="#setup">See options</a></div></figcaption></figure>
     <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-15-svc-repair-L1-1600.webp" srcset="img/fmc-15-svc-repair-L1-1600.webp 1600w, img/fmc-15-svc-repair-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A pistol with a brushed stainless frame, blued slide and checkered walnut grips" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-15-svc-repair-L2-1600.webp" srcset="img/fmc-15-svc-repair-L2-1600.webp 1600w, img/fmc-15-svc-repair-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-15-svc-repair-L3-1600.webp" srcset="img/fmc-15-svc-repair-L3-1600.webp 1600w, img/fmc-15-svc-repair-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
       <figcaption class="fc"><div class="n">Repair &amp; refurbishment</div><h3>Back to original specs</h3><div class="acts"><a class="btn" href="#repair">See restorations</a></div></figcaption></figure>
   </div>
@@ -551,17 +542,6 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
       <figcaption class="fc"><div class="n">Two color</div><h3>Blue and red</h3></figcaption></figure>
     <figure class="fr"><div class="ph"><div class="dp" data-n="3"><img src="img/fmc-23-gallery-pistol-L1-1600.webp" srcset="img/fmc-23-gallery-pistol-L1-1600.webp 1600w, img/fmc-23-gallery-pistol-L1-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A black pistol with a camouflage-coated slide and a blue magazine base on a pine board" data-d="0" loading="lazy" decoding="async"><img src="img/fmc-23-gallery-pistol-L2-1600.webp" srcset="img/fmc-23-gallery-pistol-L2-1600.webp 1600w, img/fmc-23-gallery-pistol-L2-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"><img src="img/fmc-23-gallery-pistol-L3-1600.webp" srcset="img/fmc-23-gallery-pistol-L3-1600.webp 1600w, img/fmc-23-gallery-pistol-L3-4k.webp 3840w" sizes="100vw" width="3840" height="2560" alt="" aria-hidden="true" data-d="1" loading="lazy" decoding="async"></div></div>
       <figcaption class="fc"><div class="n">Pattern</div><h3>Camo slide</h3></figcaption></figure>
-  </div>
-</section>
-
-<section class="pin optic float" id="custom" style="--len:200vh" aria-labelledby="h-opt">
-  <div class="stage">
-    <div class="scene-head"><h2 class="eyebrow" id="h-opt">Optics mounting</h2><p>Iron sights to high-end glass.</p></div>
-    <div class="rig bd" data-bd="slate">
-      <div class="layer"><div class="slot"><img src="img/ar-tan-whole-1600.webp" srcset="img/ar-tan-whole-1600.webp 1600w, img/ar-tan-whole-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A tan AR-pattern rifle with a bare top rail" loading="lazy" decoding="async"></div></div>
-      <div class="layer scope"><div class="slot"><img src="img/ar-opt-lpvo-1600.webp" srcset="img/ar-opt-lpvo-1600.webp 1600w, img/ar-opt-lpvo-4k.webp 3840w" sizes="(max-width:1280px) 92vw, 1180px" width="3840" height="2160" alt="A low-power variable riflescope on a one-piece mount settling onto the rail" loading="lazy" decoding="async"></div></div>
-    </div>
-    <ul class="plist price"><li>Mount <b>$20</b></li><li>Mount + zero <b>$40</b></li><li>Mount, zero + dope chart <b>$80</b></li></ul>
   </div>
 </section>
 
@@ -1070,15 +1050,6 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
     cst.forEach(function (li, j) { li.classList.toggle('on', j === k); });
   });
 
-  // optics: the scope settles onto the tan AR
-  var osec = $('#custom'), scope = $('#custom .scope'), olayer = $$('#custom .rig .layer');
-  E.pinned(osec, '.stage', function (p) {
-    var d = ease(band(p, 0.08, 0.5));
-    scope.style.transform = 'translateY(' + (-60 * (1 - d)).toFixed(2) + '%)';
-    scope.style.opacity = ease(band(p, 0.1, 0.34)).toFixed(3);
-    olayer.forEach(function (l) { l.style.transform = (l === scope ? scope.style.transform + ' ' : '') + 'scale(' + (0.97 + 0.03 * p).toFixed(4) + ')'; });
-  });
-
   // promise band: the river pushes in, the cards light one by one
   var bsec = $('#about'), bImg = pic('#about .slot'), cards = $$('#about .cards li');
   E.pinned(bsec, '.stage', function (p) {
@@ -1132,7 +1103,7 @@ html.motion .stackx[data-mode="calm"] .fr .ph .dp{inset:auto;left:50%;top:50%;wi
   });
 
   E.onStill(function () {
-    [hImg, hCopy, before, aft, edge, clayer, crig, scope, bImg, xwhole, xspin, xland].concat(cl, olayer, cards, rv).forEach(function (el) { if (el) el.removeAttribute('style'); });
+    [hImg, hCopy, before, aft, edge, clayer, crig, bImg, xwhole, xspin, xland].concat(cl, cards, rv).forEach(function (el) { if (el) el.removeAttribute('style'); });
     var bi = before && before.firstElementChild; if (bi) bi.removeAttribute('style');
     // add-ons still layout: parts shown apart (CSS --x/--y), markers at their resting spots, every price lit
     xparts.forEach(function (q) { q.el.style.transform = ''; if (q.mk) { q.mk.style.left = ''; q.mk.style.top = ''; q.mk.style.opacity = ''; } });
